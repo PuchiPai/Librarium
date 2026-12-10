@@ -1,0 +1,25 @@
+{% from "components.html" import icon %}
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#F7F4EE">
+<title>{% block title %}Librarium — Интеграционный каталог книг{% endblock %}</title>
+<link rel="icon" href="/static/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/librarium.css">
+<script defer src="/static/librarium.js"></script>
+</head><body>
+<a class="skip" href="#content">Перейти к содержимому</a>
+<header class="site-header"><div class="shell header-layout">
+<a class="brand" href="/" aria-label="Librarium — главная"><span class="brand-mark">{{ icon('book') }}</span><span>Librarium</span></a>
+<nav class="main-nav" id="main-navigation" aria-label="Основная навигация">
+{% for key, href, label in [('home','/','Главная'), ('catalog','/catalog','Каталог'), ('statistics','/statistics','Статистика'), ('about','/about','О проекте')] %}
+<a href="{{ href }}"{% if section == key %} aria-current="page"{% endif %}>{{ label }}</a>{% endfor %}
+</nav>
+<div class="header-actions">
+<a class="favorites-link" href="/favorites" aria-label="Избранное" {% if section == 'favorites' %}aria-current="page"{% endif %}>{{ icon('heart') }}<span data-favorite-count>0</span></a>
+<button type="button" class="menu-toggle" aria-label="Меню" aria-controls="main-navigation" aria-expanded="false">{{ icon('menu') }}</button>
+</div></div></header>
+<main id="content">{% block content %}{% endblock %}</main>
+<footer class="site-footer"><div class="shell footer-layout">
+<div><a class="brand" href="/"><span class="brand-mark">{{ icon('book') }}</span><span>Librarium</span></a><p>Интеграционный каталог книг</p></div>
+<nav aria-label="Навигация в подвале"><a href="/catalog">Каталог</a><a href="/statistics">Статистика</a><a href="/about">О проекте</a><a href="/docs">API</a></nav>
+<div><p>Учебный проект по базам данных</p><p>Данные из Google Books, Internet Archive и Project Gutenberg.</p></div>
+</div></footer><div class="toast" role="status" aria-live="polite" hidden></div></body></html>

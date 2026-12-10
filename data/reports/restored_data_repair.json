@@ -1,0 +1,59 @@
+{
+  "moved_source_records": [
+    {
+      "source": "google_books",
+      "external_id": "VtU80AEACAAJ",
+      "year": 1844,
+      "old_book_id": 678,
+      "new_book_id": 3247
+    },
+    {
+      "source": "google_books",
+      "external_id": "g319JXsTN1oC",
+      "year": 1883,
+      "old_book_id": 679,
+      "new_book_id": 3248
+    },
+    {
+      "source": "google_books",
+      "external_id": "-mA0AQAAMAAJ",
+      "year": 1919,
+      "old_book_id": 704,
+      "new_book_id": 3249
+    },
+    {
+      "source": "internet_archive",
+      "external_id": "bwb_S0-DTS-612_64_z1z6",
+      "year": 1968,
+      "old_book_id": 1662,
+      "new_book_id": 3250
+    },
+    {
+      "source": "internet_archive",
+      "external_id": "accountspapers0021vari_n1f1",
+      "year": 1939,
+      "old_book_id": 1764,
+      "new_book_id": 3251
+    },
+    {
+      "source": "internet_archive",
+      "external_id": "accountspapers0023vari_n9d9",
+      "year": 1939,
+      "old_book_id": 1764,
+      "new_book_id": 3252
+    },
+    {
+      "source": "internet_archive",
+      "external_id": "bwb_S0-DBC-905_5",
+      "year": 1967,
+      "old_book_id": 1935,
+      "new_book_id": 3253
+    }
+  ],
+  "publication_dates": {
+    "filled_from_catalog": 1960,
+    "corrected_from_catalog": 22,
+    "books_with_conflicting_catalog_years": 1,
+    "cleared_electronic_release_date": 961
+  }
+}

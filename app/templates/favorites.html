@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, crumbs, empty %}
+{% block title %}Избранное — Librarium{% endblock %}
+{% block content %}
+<div class="shell page-shell favorites-page" data-favorites-page>
+{{ crumbs([('Избранное',none)]) }}
+<section class="page-heading heading-actions"><div><h1>Избранное</h1><p>Список хранится в текущем браузере.</p></div>
+<button type="button" class="button secondary" data-clear-favorites hidden>Очистить избранное</button></section>
+<p class="loading-state" data-favorites-loading role="status">Загружаем сохранённые книги…</p>
+<div data-favorites-empty hidden>{{ empty('Здесь будут ваши любимые книги', 'Нажмите на сердечко рядом с изданием, чтобы сохранить его.', '/catalog', 'Перейти в каталог', 'heart') }}</div>
+<p class="notice" data-favorites-error role="status" hidden></p>
+<div class="book-grid discover-grid" data-favorites-grid></div>
+<noscript><p class="notice">Для просмотра избранного требуется JavaScript.</p></noscript>
+<dialog class="dialog" data-favorites-dialog aria-labelledby="clear-title">
+  <h2 id="clear-title">Очистить избранное?</h2><p>Все сохранённые в этом браузере книги будут удалены из списка.</p>
+  <form method="dialog" class="dialog-actions"><button class="button secondary" value="cancel" autofocus>Отмена</button><button class="button primary" value="clear">Очистить</button></form>
+</dialog>
+<template id="favorite-card">
+  <article class="book-card"><div class="book-visual">
+    <a class="cover-link" data-card-cover-link><div class="cover"><div class="cover-fallback">
+      {{ icon('book') }}<span class="cover-title" data-card-cover-title></span><span class="cover-author" data-card-cover-author></span>
+    </div></div></a>
+    <button type="button" class="favorite-toggle" data-favorite aria-pressed="true" aria-label="Убрать из избранного">{{ icon('heart') }}</button>
+  </div><div class="book-copy">
+    <h3><a data-card-title></a></h3><p class="book-byline" data-card-author></p>
+    <p class="book-source" data-card-source></p><p class="book-price" data-card-price></p>
+  </div></article>
+</template>
+</div>
+{% endblock %}

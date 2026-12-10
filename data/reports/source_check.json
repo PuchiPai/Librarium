@@ -1,0 +1,346 @@
+{
+  "checked_at_utc": "2026-12-09T16:57:52.113164+00:00",
+  "note": "Это контрольная проверка, не финальная выгрузка 1000+ записей.",
+  "results": [
+    {
+      "source": "Google Books",
+      "status": "OK",
+      "http_status": 200,
+      "total_items_reported": 200,
+      "returned_items": 5,
+      "items_with_title": 5,
+      "sample": [
+        {
+          "external_id": "U-1LyAaWtCoC",
+          "title": "Tess of the D'Urbervilles",
+          "authors": [
+            "Thomas Hardy"
+          ],
+          "publisher": "Wordsworth Editions",
+          "published_date": "1992",
+          "description": "Story of Tess Durbeyfield, the daughter of a poor and dissipated villager.",
+          "isbn13": "9781853260056",
+          "image_url": "http://books.google.com/books/content?id=U-1LyAaWtCoC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "source_url": "http://books.google.co.uk/books?id=U-1LyAaWtCoC&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+          "price": null
+        },
+        {
+          "external_id": "g_RaAAAAMAAJ",
+          "title": "That Hideous Strength",
+          "authors": [
+            "Clive Staples Lewis"
+          ],
+          "publisher": "Random House (UK)",
+          "published_date": "1945",
+          "description": "SF/Fantasy.",
+          "isbn13": null,
+          "image_url": "http://books.google.com/books/content?id=g_RaAAAAMAAJ&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "source_url": "http://books.google.co.uk/books?id=g_RaAAAAMAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+          "price": null
+        },
+        {
+          "external_id": "QJkOEgAAQBAJ",
+          "title": "The Black Arrow",
+          "authors": [
+            "Robert Louis Stevenson"
+          ],
+          "publisher": "Bookbasket",
+          "published_date": "2026-09-17",
+          "description": "The Black Arrow by Robert Louis Stevenson is a carefully prepared Bookjack digital edition of classic literary fiction. The book is presented for clear ebook reading, with metadata and structure designed for discoverability in a modern digital catalogue. Readers will find a work shaped by character, setting, conflict, style, and the lasting pleasures of storytelling, making it a useful addition for anyone exploring Robert Louis Stevenson's writing or building a library of enduring books.",
+          "isbn13": "9782291605553",
+          "image_url": "http://books.google.com/books/content?id=QJkOEgAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "source_url": "https://play.google.com/store/books/details?id=QJkOEgAAQBAJ&source=gbs_api",
+          "price": {
+            "amount": 0.35,
+            "currencyCode": "GBP"
+          }
+        },
+        {
+          "external_id": "6vGiDwAAQBAJ",
+          "title": "The Picture of Dorian Gray",
+          "authors": [
+            "Oscar Wilde"
+          ],
+          "publisher": "Lulu.com",
+          "published_date": "2019-07-12",
+          "description": "The Picture of Dorian Gray is the only published novel by Oscar Wilde, appearing as the lead story in Lippincott's Monthly Magazine on 20 June 1890, printed as the July 1890 issue. The magazine's editors feared the story was indecent as submitted, so they censored roughly 500 words, without Wilde's knowledge, before publication. But even with that, the story was still greeted with outrage by British reviewers, some of whom suggested that Wilde should be prosecuted on moral grounds, leading Wilde to defend the novel aggressively in letters to the British press. Today, Wilde's fin de siècle novella is considered a classic. This new edition from Immortal Books includes footnotes and images.",
+          "isbn13": "9780359788330",
+          "image_url": "http://books.google.com/books/content?id=6vGiDwAAQBAJ&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api",
+          "source_url": "http://books.google.co.uk/books?id=6vGiDwAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+          "price": null
+        },
+        {
+          "external_id": "yzs6HicjgsAC",
+          "title": "Cat's Cradle",
+          "authors": [
+            "Kurt Vonnegut"
+          ],
+          "publisher": "Dial Press Trade Paperback",
+          "published_date": "1998-09-08",
+          "description": "“A free-wheeling vehicle . . . an unforgettable ride!”—The New York Times Cat’s Cradle is Kurt Vonnegut’s satirical commentary on modern man and his madness. An apocalyptic tale of this planet’s ultimate fate, it features a midget as the protagonist, a complete, original theology created by a calypso singer, and a vision of the future that is at once blackly fatalistic and hilariously funny. A book that left an indelible mark on an entire generation of readers, Cat’s Cradle is one of the twentieth century’s most important works—and Vonnegut at his very best. “[Vonnegut is] an unimitative and inimitable social satirist.”—Harper’s Magazine “Our finest black-humorist . . . We laugh in self-defense.”—Atlantic Monthly",
+          "isbn13": "9780385333481",
+          "image_url": "http://books.google.com/books/content?id=yzs6HicjgsAC&printsec=frontcover&img=1&zoom=1&source=gbs_api",
+          "source_url": "http://books.google.co.uk/books?id=yzs6HicjgsAC&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+          "price": null
+        }
+      ]
+    },
+    {
+      "source": "Internet Archive",
+      "status": "OK",
+      "http_status": 200,
+      "total_items_reported": 5762216,
+      "returned_items": 10,
+      "items_with_title": 10,
+      "sample": [
+        {
+          "external_id": "vingtmilleliesue0000mich",
+          "title": "vingt mille liesues ous les mers",
+          "authors": "Michel Bentegeat",
+          "published_date": "1968-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": null,
+          "isbn": null,
+          "source_url": "https://archive.org/details/vingtmilleliesue0000mich",
+          "price": null
+        },
+        {
+          "external_id": "waryearsinbloomf0000dian",
+          "title": "the war years in bloomfield 1941-1945",
+          "authors": "diana j. wade",
+          "published_date": "1988-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": "eng",
+          "isbn": null,
+          "source_url": "https://archive.org/details/waryearsinbloomf0000dian",
+          "price": null
+        },
+        {
+          "external_id": "zheyangxueriyuzu0000unse",
+          "title": "Zhe yang xue ri yu zui you xiao",
+          "authors": null,
+          "published_date": "2011-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": [
+            "chi",
+            "jpn"
+          ],
+          "isbn": [
+            "9787546354934",
+            "7546354935"
+          ],
+          "source_url": "https://archive.org/details/zheyangxueriyuzu0000unse",
+          "price": null
+        },
+        {
+          "external_id": "watchashore0000fmsa",
+          "title": "Watch Ashore",
+          "authors": "F.M.Savage",
+          "published_date": "1965-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": null,
+          "isbn": null,
+          "source_url": "https://archive.org/details/watchashore0000fmsa",
+          "price": null
+        },
+        {
+          "external_id": "townbelow0000roge_a0x0",
+          "title": "The town below",
+          "authors": "Roger Lemelin",
+          "published_date": "1948-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": null,
+          "isbn": null,
+          "source_url": "https://archive.org/details/townbelow0000roge_a0x0",
+          "price": null
+        },
+        {
+          "external_id": "trackofman0000henr_z7b0",
+          "title": "The Track Of Man",
+          "authors": "Henry Field",
+          "published_date": "1953-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": "eng",
+          "isbn": null,
+          "source_url": "https://archive.org/details/trackofman0000henr_z7b0",
+          "price": null
+        },
+        {
+          "external_id": "uponthiscontent0000abel",
+          "title": "upon this content",
+          "authors": "abel plenn",
+          "published_date": "1949-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": "eng",
+          "isbn": null,
+          "source_url": "https://archive.org/details/uponthiscontent0000abel",
+          "price": null
+        },
+        {
+          "external_id": "tragicmuse0002henr_f8s3",
+          "title": "The Tragic Muse",
+          "authors": "Henry James",
+          "published_date": "1936-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": "eng",
+          "isbn": null,
+          "source_url": "https://archive.org/details/tragicmuse0002henr_f8s3",
+          "price": null
+        },
+        {
+          "external_id": "treasuresofideas0000unse_z5b7",
+          "title": "Treasures of Ideas and Thoughts",
+          "authors": "Rabbi Hersch Kohn",
+          "published_date": "1933-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": "eng",
+          "isbn": null,
+          "source_url": "https://archive.org/details/treasuresofideas0000unse_z5b7",
+          "price": null
+        },
+        {
+          "external_id": "transactionsofam0039lrcl",
+          "title": "Transactions of the American Philosophical Society",
+          "authors": "L.R. Cleveland",
+          "published_date": "1949-01-01T00:00:00Z",
+          "description": null,
+          "subjects": null,
+          "language": null,
+          "isbn": null,
+          "source_url": "https://archive.org/details/transactionsofam0039lrcl",
+          "price": null
+        }
+      ],
+      "query": "mediatype:texts AND collection:internetarchivebooks"
+    },
+    {
+      "source": "Project Gutenberg",
+      "status": "OK",
+      "http_status": 200,
+      "compressed_bytes": 5602458,
+      "sample_rows": 10,
+      "columns": [
+        "Text#",
+        "Type",
+        "Issued",
+        "Title",
+        "Language",
+        "Authors",
+        "Subjects",
+        "LoCC",
+        "Bookshelves"
+      ],
+      "sample": [
+        {
+          "external_id": "1",
+          "title": "The Declaration of Independence of the United States of America",
+          "authors": "Jefferson, Thomas, 1743-1826",
+          "issued": "1971-12-01",
+          "language": "en",
+          "subjects": "United States -- History -- Revolution, 1775-1783 -- Sources; United States. Declaration of Independence",
+          "source_url": "https://www.gutenberg.org/ebooks/1",
+          "price": null
+        },
+        {
+          "external_id": "2",
+          "title": "The United States Bill of Rights\r\nThe Ten Original Amendments to the Constitution of the United States",
+          "authors": "United States",
+          "issued": "1972-12-01",
+          "language": "en",
+          "subjects": "Civil rights -- United States -- Sources; United States. Constitution. 1st-10th Amendments",
+          "source_url": "https://www.gutenberg.org/ebooks/2",
+          "price": null
+        },
+        {
+          "external_id": "3",
+          "title": "John F. Kennedy's Inaugural Address",
+          "authors": "Kennedy, John F. (John Fitzgerald), 1917-1963",
+          "issued": "1973-11-01",
+          "language": "en",
+          "subjects": "United States -- Foreign relations -- 1961-1963; Presidents -- United States -- Inaugural addresses",
+          "source_url": "https://www.gutenberg.org/ebooks/3",
+          "price": null
+        },
+        {
+          "external_id": "4",
+          "title": "Lincoln's Gettysburg Address\r\nGiven November 19, 1863 on the battlefield near Gettysburg, Pennsylvania, USA",
+          "authors": "Lincoln, Abraham, 1809-1865",
+          "issued": "1973-11-01",
+          "language": "en",
+          "subjects": "Consecration of cemeteries -- Pennsylvania -- Gettysburg; Soldiers' National Cemetery (Gettysburg, Pa.); Lincoln, Abraham, 1809-1865. Gettysburg address",
+          "source_url": "https://www.gutenberg.org/ebooks/4",
+          "price": null
+        },
+        {
+          "external_id": "5",
+          "title": "The United States Constitution",
+          "authors": "United States",
+          "issued": "1975-12-01",
+          "language": "en",
+          "subjects": "United States -- Politics and government -- 1783-1789 -- Sources; United States. Constitution",
+          "source_url": "https://www.gutenberg.org/ebooks/5",
+          "price": null
+        },
+        {
+          "external_id": "6",
+          "title": "Give Me Liberty or Give Me Death",
+          "authors": "Henry, Patrick, 1736-1799",
+          "issued": "1976-12-01",
+          "language": "en",
+          "subjects": "Speeches, addresses, etc., American; United States -- Politics and government -- 1775-1783 -- Sources; Virginia -- Politics and government -- 1775-1783 -- Sources",
+          "source_url": "https://www.gutenberg.org/ebooks/6",
+          "price": null
+        },
+        {
+          "external_id": "7",
+          "title": "The Mayflower Compact",
+          "authors": "",
+          "issued": "1977-12-01",
+          "language": "en",
+          "subjects": "Massachusetts -- History -- New Plymouth, 1620-1691 -- Sources; Pilgrims (New Plymouth Colony); Mayflower Compact (1620)",
+          "source_url": "https://www.gutenberg.org/ebooks/7",
+          "price": null
+        },
+        {
+          "external_id": "8",
+          "title": "Abraham Lincoln's Second Inaugural Address",
+          "authors": "Lincoln, Abraham, 1809-1865",
+          "issued": "1978-12-01",
+          "language": "en",
+          "subjects": "United States -- Politics and government -- 1861-1865; Presidents -- United States -- Inaugural addresses",
+          "source_url": "https://www.gutenberg.org/ebooks/8",
+          "price": null
+        },
+        {
+          "external_id": "9",
+          "title": "Abraham Lincoln's First Inaugural Address",
+          "authors": "Lincoln, Abraham, 1809-1865",
+          "issued": "1979-12-01",
+          "language": "en",
+          "subjects": "United States -- Politics and government -- 1861-1865; Presidents -- United States -- Inaugural addresses",
+          "source_url": "https://www.gutenberg.org/ebooks/9",
+          "price": null
+        },
+        {
+          "external_id": "10",
+          "title": "The King James Version of the Bible",
+          "authors": "",
+          "issued": "1989-08-01",
+          "language": "en",
+          "subjects": "Bible",
+          "source_url": "https://www.gutenberg.org/ebooks/10",
+          "price": null
+        }
+      ]
+    }
+  ]
+}

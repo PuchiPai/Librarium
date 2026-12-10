@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, cover, card %}
+{% block content %}
+<div class="shell">
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero-copy"><p class="eyebrow"><span></span> Интеграционный каталог книг</p>
+  <h1 id="hero-heading">Мир книг.<br><em>В одном месте.</em></h1>
+  <p>Исследуйте тысячи изданий из международных книжных каталогов в единой цифровой библиотеке.</p>
+  <form class="hero-search" action="/catalog">
+    <label class="sr-only" for="hero-query">Название книги, автор или ISBN</label>
+    {{ icon('search') }}<input id="hero-query" name="q" placeholder="Название книги, автор или ISBN" maxlength="200">
+    <button class="button primary" type="submit">Найти книгу {{ icon('arrow') }}</button>
+  </form></div>
+  <div class="hero-art" aria-label="Издания из каталога"><div class="hero-orbit"></div>
+  <span class="hero-art-index">{{ icon('layer') }} Обложки из каталога</span>
+  {% for book in featured[:3] %}<a class="hero-cover hero-cover-{{ loop.index }}" href="/books/{{ book.id }}" aria-label="{{ book.title }}">{{ cover(book, false) }}</a>{% endfor %}
+  {% if not featured %}<div class="hero-drawing">{{ icon('book') }}</div>{% endif %}</div>
+</section>
+<section class="hero-stats" aria-label="Каталог в цифрах">
+{% for key, label, glyph in [('catalog_editions','Изданий в каталоге','book'),('authors','Авторов','people'),('source_count','Источника данных','layer')] %}
+<div class="hero-stat"><span class="stat-icon">{{ icon(glyph) }}</span><div><strong>{{ stats[key]|number }}</strong><span>{{ label }}</span></div></div>
+{% endfor %}</section>
+<section class="home-section"><div class="section-heading"><h2>Откройте для себя</h2><a class="inline-link" href="/catalog">Перейти в каталог {{ icon('arrow') }}</a></div>
+<div class="book-grid discover-grid">{% for book in featured %}{{ card(book) }}{% endfor %}</div></section>
+<section class="home-section"><div class="section-heading"><h2>Источники каталога</h2><a class="inline-link" href="/statistics">Статистика {{ icon('arrow') }}</a></div><div class="source-grid">
+{% for source in stats.sources %}{% set info = source_info.get(source.code) %}<article class="source-tile"><span class="source-mark source-{{ source.code }}">{{ icon('layer') }}</span>
+<h3>{{ source.name }}</h3>{% if info %}<p>{{ info[1] }}</p>{% endif %}<div class="source-tile-bottom">
+<strong>{{ source.catalog_editions|number }} <small>изданий в каталоге</small></strong>{% if info %}<a href="{{ info[2] }}" target="_blank" rel="noopener noreferrer" aria-label="{{ source.name }} — официальный сайт">{{ icon('external') }}</a>{% endif %}</div></article>{% endfor %}
+</div></section>
+<section class="home-section how-section"><div class="section-heading"><h2>Как работает Librarium</h2></div><ol class="steps">
+<li><strong>Собираем</strong><p>Получаем книжные карточки из трёх открытых каталогов.</p></li>
+<li><strong>Проверяем</strong><p>Приводим поля к общему формату и проверяем ISBN.</p></li>
+<li><strong>Связываем</strong><p>Объединяем карточки подтверждённых одинаковых изданий.</p></li>
+<li><strong>Открываем поиск</strong><p>Показываем издание и все его источники в одном месте.</p></li>
+</ol></section></div>
+{% endblock %}

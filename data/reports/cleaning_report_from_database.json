@@ -1,0 +1,47 @@
+{
+    "sources": {
+        "google_books": {
+            "source_name": "Google Books",
+            "raw_records": 1113,
+            "invalid_json_lines": 0,
+            "without_title": 0,
+            "without_id": 0,
+            "duplicate_source_ids": 0,
+            "cleaned_records": 1113
+        },
+        "internet_archive": {
+            "source_name": "Internet Archive",
+            "raw_records": 1110,
+            "invalid_json_lines": 0,
+            "without_title": 0,
+            "without_id": 0,
+            "duplicate_source_ids": 0,
+            "cleaned_records": 1110
+        },
+        "gutenberg": {
+            "source_name": "Project Gutenberg",
+            "raw_records": 1100,
+            "invalid_json_lines": 0,
+            "without_title": 0,
+            "without_id": 0,
+            "duplicate_source_ids": 0,
+            "cleaned_records": 1100
+        }
+    },
+    "total_raw": 3323,
+    "total_invalid_json_lines": 0,
+    "total_without_title": 0,
+    "total_without_id": 0,
+    "total_duplicate_source_ids": 0,
+    "input": "source_records.raw_data",
+    "total_cleaned_records": 3323,
+    "unique_books": 3311,
+    "duplicates_removed": 12,
+    "merged_by_isbn": 12,
+    "merged_by_title_author": 0,
+    "source_record_counts": {
+        "google_books": 1113,
+        "internet_archive": 1110,
+        "gutenberg": 1100
+    }
+}

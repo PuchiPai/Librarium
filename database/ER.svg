@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1390" height="750" viewBox="0 0 1390 750" role="img" aria-labelledby="title description">
+<title id="title">ER-диаграмма интеграционного каталога книг</title>
+<desc id="description">Пять таблиц с типами полей, первичными и внешними ключами и кардинальностями. Издания связаны с источниками через source_records и с авторами через book_authors.</desc>
+<style>
+ text{font-family:"Segoe UI",Arial,sans-serif;fill:#183147}
+ .h1{font-size:35px;font-weight:700}
+ .subtitle{font-size:16px;fill:#3f6075}
+ .name{font-size:22px;font-weight:700;fill:white}
+ .field{font-family:Consolas,"Courier New",monospace;font-size:15px;fill:#162c3f}
+ .field-type{font-family:Consolas,"Courier New",monospace;font-size:14px;fill:#41566c}
+ .tag{font-size:13px;font-weight:700;fill:#195c5b}
+ .cardinality{font-size:14px;font-weight:700;fill:#1e5663}
+ .note{font-size:14px;fill:#294658}
+ .link{fill:none;stroke:#42818c;stroke-width:2}
+</style>
+<rect width="1390" height="750" fill="#edf3f7"/>
+
+<text class="h1" x="50" y="63">ER-диаграмма каталога книг</text>
+<text class="subtitle" x="50" y="94">PostgreSQL · издания, записи источников и авторы</text>
+<path class="link" d="M438 211H530 M928 211H1020 M438 494H482V559H530 M928 559H1020"/>
+<text class="cardinality" x="448" y="203">1</text>
+<text class="cardinality" x="488" y="203">0..N</text>
+<text class="cardinality" x="942" y="203">0..N</text>
+<text class="cardinality" x="1003" y="203">1</text>
+<text class="cardinality" x="450" y="485">1</text>
+<text class="cardinality" x="486" y="551">0..N</text>
+<text class="cardinality" x="942" y="551">0..N</text>
+<text class="cardinality" x="1003" y="551">1</text>
+<rect x="50" y="128" width="388" height="445" rx="9" fill="#fff" stroke="#a9bfcc"/>
+<path d="M59 128h370a9 9 0 0 1 9 9v35h-388v-35a9 9 0 0 1 9 -9Z" fill="#163a50"/>
+<text class="name" x="66" y="157">books</text>
+<rect x="51" y="174" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="191">id</text>
+<text class="field-type" x="228" y="191">integer</text>
+<text class="tag" x="358" y="191">PK</text>
+<text class="field" x="66" y="217">dedup_key</text>
+<text class="field-type" x="228" y="217">varchar(700)</text>
+<text class="tag" x="358" y="217">UK</text>
+<rect x="51" y="226" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="243">title</text>
+<text class="field-type" x="228" y="243">text</text>
+<text class="field" x="66" y="269">normalized_title</text>
+<text class="field-type" x="228" y="269">text</text>
+<rect x="51" y="278" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="295">publisher</text>
+<text class="field-type" x="228" y="295">text</text>
+<text class="field" x="66" y="321">published_date</text>
+<text class="field-type" x="228" y="321">varchar(100)</text>
+<rect x="51" y="330" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="347">published_year</text>
+<text class="field-type" x="228" y="347">integer</text>
+<text class="field" x="66" y="373">description</text>
+<text class="field-type" x="228" y="373">text</text>
+<rect x="51" y="382" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="399">page_count</text>
+<text class="field-type" x="228" y="399">integer</text>
+<text class="field" x="66" y="425">language</text>
+<text class="field-type" x="228" y="425">varchar(50)</text>
+<rect x="51" y="434" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="451">isbns</text>
+<text class="field-type" x="228" y="451">json</text>
+<text class="field" x="66" y="477">categories</text>
+<text class="field-type" x="228" y="477">json</text>
+<rect x="51" y="486" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="503">url</text>
+<text class="field-type" x="228" y="503">text</text>
+<text class="field" x="66" y="529">image_url</text>
+<text class="field-type" x="228" y="529">text</text>
+<rect x="51" y="538" width="386" height="26" fill="#f3f7fa"/>
+<text class="field" x="66" y="555">catalog_issue</text>
+<text class="field-type" x="228" y="555">varchar(32)</text>
+<rect x="530" y="128" width="398" height="289" rx="9" fill="#fff" stroke="#a9bfcc"/>
+<path d="M539 128h380a9 9 0 0 1 9 9v35h-398v-35a9 9 0 0 1 9 -9Z" fill="#163a50"/>
+<text class="name" x="546" y="157">source_records</text>
+<rect x="531" y="174" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="191">id</text>
+<text class="field-type" x="708" y="191">integer</text>
+<text class="tag" x="848" y="191">PK</text>
+<text class="field" x="546" y="217">book_id</text>
+<text class="field-type" x="708" y="217">integer</text>
+<text class="tag" x="848" y="217">FK</text>
+<rect x="531" y="226" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="243">source_id</text>
+<text class="field-type" x="708" y="243">integer</text>
+<text class="tag" x="848" y="243">FK · UK¹</text>
+<text class="field" x="546" y="269">external_id</text>
+<text class="field-type" x="708" y="269">varchar(300)</text>
+<text class="tag" x="848" y="269">UK¹</text>
+<rect x="531" y="278" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="295">source_url</text>
+<text class="field-type" x="708" y="295">text</text>
+<text class="field" x="546" y="321">raw_data</text>
+<text class="field-type" x="708" y="321">json</text>
+<rect x="531" y="330" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="347">price</text>
+<text class="field-type" x="708" y="347">numeric</text>
+<text class="field" x="546" y="373">price_currency</text>
+<text class="field-type" x="708" y="373">varchar(3)</text>
+<rect x="531" y="382" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="399">collected_at</text>
+<text class="field-type" x="708" y="399">timestamptz</text>
+<rect x="1020" y="128" width="320" height="133" rx="9" fill="#fff" stroke="#a9bfcc"/>
+<path d="M1029 128h302a9 9 0 0 1 9 9v35h-320v-35a9 9 0 0 1 9 -9Z" fill="#163a50"/>
+<text class="name" x="1036" y="157">sources</text>
+<rect x="1021" y="174" width="318" height="26" fill="#f3f7fa"/>
+<text class="field" x="1036" y="191">id</text>
+<text class="field-type" x="1198" y="191">integer</text>
+<text class="tag" x="1301" y="191">PK</text>
+<text class="field" x="1036" y="217">code</text>
+<text class="field-type" x="1198" y="217">varchar(50)</text>
+<text class="tag" x="1301" y="217">UK</text>
+<rect x="1021" y="226" width="318" height="26" fill="#f3f7fa"/>
+<text class="field" x="1036" y="243">name</text>
+<text class="field-type" x="1198" y="243">varchar(150)</text>
+<rect x="530" y="485" width="398" height="133" rx="9" fill="#fff" stroke="#a9bfcc"/>
+<path d="M539 485h380a9 9 0 0 1 9 9v35h-398v-35a9 9 0 0 1 9 -9Z" fill="#163a50"/>
+<text class="name" x="546" y="514">book_authors</text>
+<rect x="531" y="531" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="548">book_id</text>
+<text class="field-type" x="708" y="548">integer</text>
+<text class="tag" x="848" y="548">PK · FK</text>
+<text class="field" x="546" y="574">author_id</text>
+<text class="field-type" x="708" y="574">integer</text>
+<text class="tag" x="848" y="574">PK · FK</text>
+<rect x="531" y="583" width="396" height="26" fill="#f3f7fa"/>
+<text class="field" x="546" y="600">position</text>
+<text class="field-type" x="708" y="600">integer</text>
+<rect x="1020" y="485" width="320" height="133" rx="9" fill="#fff" stroke="#a9bfcc"/>
+<path d="M1029 485h302a9 9 0 0 1 9 9v35h-320v-35a9 9 0 0 1 9 -9Z" fill="#163a50"/>
+<text class="name" x="1036" y="514">authors</text>
+<rect x="1021" y="531" width="318" height="26" fill="#f3f7fa"/>
+<text class="field" x="1036" y="548">id</text>
+<text class="field-type" x="1198" y="548">integer</text>
+<text class="tag" x="1301" y="548">PK</text>
+<text class="field" x="1036" y="574">name</text>
+<text class="field-type" x="1198" y="574">varchar(500)</text>
+<rect x="1021" y="583" width="318" height="26" fill="#f3f7fa"/>
+<text class="field" x="1036" y="600">normalized_name</text>
+<text class="field-type" x="1198" y="600">varchar(700)</text>
+<text class="tag" x="1301" y="600">UK</text>
+<text class="note" x="50" y="648">PK — первичный ключ · FK — внешний ключ · UK — уникальность</text>
+<text class="note" x="50" y="675">¹ Уникальна пара source_records (source_id, external_id). Составной PK book_authors: (book_id, author_id).</text>
+<text class="note" x="50" y="702">Связи 1 → 0..N. В каждой дочерней строке соответствующий FK обязателен. catalog_books — представление отфильтрованных книг.</text>
+</svg>

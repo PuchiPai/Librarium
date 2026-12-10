@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, crumbs, cover, favorite, price %}
+{% block title %}{{ book.title }} — Librarium{% endblock %}
+{% block content %}
+<div class="shell page-shell detail-page">
+{{ crumbs([('Каталог','/catalog'), (book.title,none)]) }}
+<section class="detail-hero">
+  <div class="detail-art">{{ cover(book, false) }}</div>
+  <div class="detail-intro"><p class="eyebrow"><span></span> Карточка издания</p><h1>{{ book.title }}</h1>
+    <p class="edition-author">{{ book.authors|join(', ') if book.authors else 'Автор не указан' }}</p>
+    <div class="edition-tags">{% if book.published_year %}<span>{{ book.published_year }}</span>{% endif %}
+    {% if book.language %}<span>{{ book.language|language_label }}</span>{% endif %}
+    {% if book.publisher %}<span>{{ book.publisher }}</span>{% endif %}</div>
+    {% if book.isbns %}<p class="edition-isbn">ISBN {{ book.isbns|join(' · ') }}</p>{% endif %}
+    <div class="edition-actions">{{ favorite(book, true) }} <a class="button primary" href="#sources">К источникам {{ icon('arrow') }}</a></div>
+    <p class="edition-status">{{ icon('layer') }}
+      {% if book.source_names|length > 1 %}Найдено в нескольких источниках · {{ book.source_names|length }}
+      {% elif book.source_names %}Один источник · {{ book.source_names|first }}{% else %}Источники не указаны{% endif %}
+    </p>
+  </div>
+</section>
+<div class="detail-body">
+  <section class="panel description"><h2>Описание</h2>{% if book.description %}<p>{{ book.description }}</p>{% else %}<p class="muted">Описание отсутствует в доступных данных источников</p>{% endif %}</section>
+  <section class="panel bibliography"><h2>Библиографические сведения</h2><dl>
+  {% for label, value in [('Издательство',book.publisher),('Дата издания',(book.published_date or book.published_year)|publication_date),('Язык',book.language|language_label),('Страниц',book.page_count),('ISBN',book.isbns|join(', ')),('Тематика',book.categories|join(' · '))] %}
+  {% if value is not none and value != '' %}<div><dt>{{ label }}</dt><dd>{{ value }}</dd></div>{% endif %}{% endfor %}
+  </dl></section>
+</div>
+<section class="detail-sources" id="sources"><div class="section-heading"><h2>Доступные источники</h2><span class="muted">Карточек: {{ book.offers|length }}</span></div>
+  <p class="source-disclaimer">Сведения о ценах приведены по данным каталогов. Доступность издания уточняйте на сайте источника.</p>
+  <div class="offer-list">{% for offer in book.offers %}<article class="offer-row">
+    <div class="offer-label"><span class="source-mark source-{{ offer.source_code }}">{{ icon('layer') }}</span><div><h3>{{ offer.source_name }}</h3>
+      {% if offer.source_title %}<p>{{ offer.source_title }}</p>{% endif %}
+      {% if offer.collected_at %}<small>Сбор {{ offer.collected_at.strftime('%d.%m.%Y') }}</small>{% endif %}
+    </div></div>
+    {% if offer.price is not none and offer.currency %}<p class="price">{{ offer.price|money(offer.currency) }}</p>{% else %}<p class="muted">Цена не указана</p>{% endif %}
+    {% set external = offer.url|safe_url %}
+    {% if external %}<a class="button secondary" href="{{ external }}" target="_blank" rel="noopener noreferrer">Перейти к источнику {{ icon('external') }}</a>{% else %}<span class="muted">Ссылка не указана</span>{% endif %}
+  </article>{% endfor %}</div>
+</section>
+</div>
+{% endblock %}

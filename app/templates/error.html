@@ -1,0 +1,4 @@
+{% extends "base.html" %}
+{% from "components.html" import empty %}
+{% block title %}{{ heading }} — Librarium{% endblock %}
+{% block content %}<div class="shell page-shell error-page"><p class="eyebrow">Ошибка {{ code }}</p>{{ empty(heading, message, '/catalog', 'Вернуться в каталог', 'info') }}</div>{% endblock %}

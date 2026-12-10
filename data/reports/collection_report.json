@@ -1,0 +1,49 @@
+{
+  "collected_at_utc": "2026-12-09T16:51:07.495801+00:00",
+  "target_per_source": 1100,
+  "format": "JSON Lines (one JSON object per line, UTF-8)",
+  "results": [
+    {
+      "source": "Project Gutenberg",
+      "file": "data\\raw\\gutenberg.jsonl",
+      "unique_records": 1100,
+      "target_records": 1100,
+      "target_reached": true,
+      "catalog_archive": "data\\raw\\pg_catalog.csv.gz",
+      "catalog_note": "Поле Issued отражает дату выпуска электронной книги в Project Gutenberg, а не обязательно дату первой печатной публикации.",
+      "status": "OK",
+      "saved_records": 1100,
+      "added_records": 100
+    },
+    {
+      "source": "Google Books",
+      "file": "data\\raw\\google_books.jsonl",
+      "unique_records": 1100,
+      "target_records": 1100,
+      "target_reached": true,
+      "queries": [
+        {
+          "query": "subject:literature",
+          "total_items_reported": 200,
+          "pages_loaded": 10,
+          "new_unique_records": 100
+        }
+      ],
+      "status": "OK",
+      "saved_records": 1100,
+      "added_records": 100
+    },
+    {
+      "source": "Internet Archive",
+      "file": "data\\raw\\internet_archive.jsonl",
+      "unique_records": 1100,
+      "total_items_reported": 5762216,
+      "target_records": 1100,
+      "target_reached": true,
+      "query": "mediatype:texts AND collection:internetarchivebooks",
+      "status": "OK",
+      "saved_records": 1100,
+      "added_records": 100
+    }
+  ]
+}

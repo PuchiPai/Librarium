@@ -1,0 +1,2780 @@
+{
+  "historical": {
+    "12": [
+      {
+        "source": "google_books",
+        "external_id": "3oSqDwAAQBAJ",
+        "title": "Oliver Twist",
+        "normalized_title": "oliver twist",
+        "authors": [
+          "Charles Dickens"
+        ],
+        "publisher": "Jaico Publishing House",
+        "published_date": "2019-01-01",
+        "published_year": 2019,
+        "description": "JAICO ILLUSTARTED CLASSICS SERIES is a collection of beloved children’s classics read by generations all over the world. Rich with adventures and thrills, these immortal stories with vivid illustrations are designed to delight young readers. IN A RAMSHACKLE workhouse of a parish in England, a baby boy was born to a woman who died in childbirth. The boy was named OLIVER TWIST. He spent a sad childhood in abject misery in various workhouses. At the age of twelve, he runs away to London where he is picked up by a notorious criminal, Fagin, a mastermind at house breaking, pickpocketing and petty thievery. He teaches Oliver all these evil deeds. But a kind-hearted gentleman robbed by Fagin sympathizes with the plight of Oliver and helps him to find a family, his inheritance and above all Oliver’s true identity. CHARLES DICKENS was born in a little house in Landport, Portsea, England. The second of eight children, he grew up in a family frequently beset by financial insecurity. When the family fortunes improved, Dickens went back to school, after which he became an office boy, a freelance reporter, and finally an author.",
+        "page_count": 220,
+        "language": "en",
+        "isbns": [
+          "9789388423038"
+        ],
+        "categories": [
+          "Fiction"
+        ],
+        "url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "canonical_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "source_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:3oSqDwAAQBAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "730",
+        "title": "Oliver Twist",
+        "normalized_title": "oliver twist",
+        "authors": [
+          "Dickens, Charles, 1812-1870"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Orphans -- Fiction",
+          "London (England) -- Fiction",
+          "Bildungsromans",
+          "Boys -- Fiction",
+          "Criminals -- Fiction",
+          "Kidnapping victims -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/730",
+        "canonical_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/730",
+        "issued": "1996-11-01",
+        "processed_key": "source:gutenberg:730"
+      }
+    ],
+    "81": [
+      {
+        "source": "google_books",
+        "external_id": "qzSZuQAACAAJ",
+        "title": "On the Nature of Things",
+        "normalized_title": "on the nature of things",
+        "authors": [
+          "Titus Lucretius Carus"
+        ],
+        "publisher": "Tredition Classics",
+        "published_date": "2011-11",
+        "published_year": 2011,
+        "description": "This book is part of the TREDITION CLASSICS series. The creators of this series are united by passion for literature and driven by the intention of making all public domain books available in printed format again - worldwide. At tredition we believe that a great book never goes out of style. Several mostly non-profit literature projects provide content to tredition. To support their good work, tredition donates a portion of the proceeds from each sold copy. As a reader of a TREDITION CLASSICS book, you support our mission to save many of the amazing works of world literature from oblivion.",
+        "page_count": 198,
+        "language": "en",
+        "isbns": [
+          "9783842438675"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:qzSZuQAACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "785",
+        "title": "On the Nature of Things",
+        "normalized_title": "on the nature of things",
+        "authors": [
+          "Lucretius Carus, Titus, 95? BCE-50? BCE",
+          "Leonard, William Ellery, 1876-1944 [Translator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic poetry, Latin -- Translations into English",
+          "Philosophy, Ancient -- Poetry"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/785",
+        "canonical_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/785",
+        "issued": "1997-01-01",
+        "processed_key": "source:gutenberg:785"
+      }
+    ],
+    "83": [
+      {
+        "source": "google_books",
+        "external_id": "ppC2MwEACAAJ",
+        "title": "Peter Pan",
+        "normalized_title": "peter pan",
+        "authors": [
+          "James Matthew Barrie"
+        ],
+        "publisher": "",
+        "published_date": "2011",
+        "published_year": 2011,
+        "description": "Welcome to the world of miniature books! Experience the true meaning of a miniature book. It is not just about the size! These books will impress you with their readability and perfect quality right down to the last detail. Features: Unabridged original text; Complete new typesetting for an optimum of readability; Hardcover books with slipcases; Standard & Limited Edition gilt-edged editions available.",
+        "page_count": 508,
+        "language": "en",
+        "isbns": [
+          "9783861841845"
+        ],
+        "categories": [
+          "Fantasy fiction"
+        ],
+        "url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:ppC2MwEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "16",
+        "title": "Peter Pan",
+        "normalized_title": "peter pan",
+        "authors": [
+          "Barrie, J. M. (James Matthew), 1860-1937"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fantasy literature",
+          "Peter Pan (Fictitious character) -- Fiction",
+          "Never-Never Land (Imaginary place) -- Fiction",
+          "Pirates -- Fiction",
+          "Fairies -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/16",
+        "canonical_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/16",
+        "issued": "2008-06-25",
+        "processed_key": "source:gutenberg:16"
+      }
+    ],
+    "129": [
+      {
+        "source": "google_books",
+        "external_id": "zo9GrgEACAAJ",
+        "title": "Dorothy and the Wizard in Oz",
+        "normalized_title": "dorothy and the wizard in oz",
+        "authors": [
+          "L. Baum"
+        ],
+        "publisher": "CreateSpace",
+        "published_date": "2015-03-23",
+        "published_year": 2015,
+        "description": "Dorothy is joining Uncle Henry in California at Hugson's Ranch, on their way home from Australia, Dorothy having visited friends in San Francisco. She strikes up an acquaintance with Hugson's nephew and her second cousin, Zeb of Hugson's Ranch. Dorothy, Eureka, her cat and Zeb are riding a buggy being pulled by a cab-horse named Jim when an earthquake starts and opens a crevice beneath them that sends them hurtling into the bowels of the Earth. Dorothy, Eureka, Jim, Zeb, and the buggy alight in the Land of the Mangaboos, a race of vegetable people who accuse them of causing the Rain of Stones, what the Mangaboos call the earthquake because they are beneath the surface of the Earth, and earth instead falls on them. Zeb is surprised by this strange new land, but Dorothy surmises that they are in a fairy country because they are meeting vegetable people and Jim and Eureka are now speaking. Just as they are about to be sentenced to death by the Mangaboos, a hot air balloon falls out of the sky and in the basket is the Wizard of Oz.",
+        "page_count": 150,
+        "language": "en",
+        "isbns": [
+          "9781508993155"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:zo9GrgEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "420",
+        "title": "Dorothy and the Wizard in Oz",
+        "normalized_title": "dorothy and the wizard in oz",
+        "authors": [
+          "Baum, L. Frank (Lyman Frank), 1856-1919"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Oz (Imaginary place) -- Juvenile fiction",
+          "Fantasy literature",
+          "Friendship -- Juvenile fiction",
+          "Dragons -- Juvenile fiction",
+          "Cousins -- Juvenile fiction",
+          "Mountains -- Juvenile fiction",
+          "Magic -- Juvenile fiction",
+          "Cats -- Juvenile fiction",
+          "Ranches -- Juvenile fiction",
+          "Earthquakes -- Juvenile fiction",
+          "Kittens -- Juvenile fiction",
+          "Nephews -- Juvenile fiction",
+          "Trials -- Juvenile fiction",
+          "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+          "Wizard of Oz (Fictitious character) -- Juvenile fiction",
+          "Piglets -- Juvenile fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/420",
+        "canonical_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/420",
+        "issued": "1996-02-01",
+        "processed_key": "source:gutenberg:420"
+      }
+    ],
+    "1101": [
+      {
+        "source": "internet_archive",
+        "external_id": "thissideofparadi0000fsco_i2p2",
+        "title": "This Side Of Paradise",
+        "normalized_title": "this side of paradise",
+        "authors": [
+          "F. Scott Fitzgerald"
+        ],
+        "publisher": "",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/thissideofparadi0000fsco_i2p2",
+        "canonical_url": "https://archive.org/details/thissideofparadi0000fsco_i2p2",
+        "source_url": "https://archive.org/details/thissideofparadi0000fsco_i2p2",
+        "issued": null,
+        "processed_key": "source:internet_archive:thissideofparadi0000fsco_i2p2"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "thissideofparadi0000fsco_y9x4",
+        "title": "this side of paradise",
+        "normalized_title": "this side of paradise",
+        "authors": [
+          "f. scott fitzgerald"
+        ],
+        "publisher": "charles scribner's sons",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/thissideofparadi0000fsco_y9x4",
+        "canonical_url": "https://archive.org/details/thissideofparadi0000fsco_i2p2",
+        "source_url": "https://archive.org/details/thissideofparadi0000fsco_y9x4",
+        "issued": null,
+        "processed_key": "source:internet_archive:thissideofparadi0000fsco_y9x4"
+      }
+    ],
+    "1120": [
+      {
+        "source": "internet_archive",
+        "external_id": "treasureisland0000unse_i6p3",
+        "title": "treasure island",
+        "normalized_title": "treasure island",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/treasureisland0000unse_i6p3",
+        "canonical_url": "https://www.gutenberg.org/ebooks/120",
+        "source_url": "https://archive.org/details/treasureisland0000unse_i6p3",
+        "issued": null,
+        "processed_key": "source:internet_archive:treasureisland0000unse_i6p3"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "120",
+        "title": "Treasure Island",
+        "normalized_title": "treasure island",
+        "authors": [
+          "Stevenson, Robert Louis, 1850-1894",
+          "Rhead, Louis, 1857-1926 [Illustrator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Sea stories",
+          "Pirates -- Fiction",
+          "Treasure troves -- Fiction",
+          "Treasure Island (Imaginary place) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/120",
+        "canonical_url": "https://www.gutenberg.org/ebooks/120",
+        "source_url": "https://www.gutenberg.org/ebooks/120",
+        "issued": "2006-02-26",
+        "processed_key": "source:gutenberg:120"
+      }
+    ],
+    "1158": [
+      {
+        "source": "internet_archive",
+        "external_id": "bwb_T4-ALC-718",
+        "title": "The Moneyman",
+        "normalized_title": "the moneyman",
+        "authors": [
+          "Thomas B.Costain"
+        ],
+        "publisher": "Garden City",
+        "published_date": "1947-01-01T00:00:00Z",
+        "published_year": 1947,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/bwb_T4-ALC-718",
+        "canonical_url": "https://archive.org/details/moneyman0000thom_o7l7",
+        "source_url": "https://archive.org/details/bwb_T4-ALC-718",
+        "issued": null,
+        "processed_key": "source:internet_archive:bwb_T4-ALC-718"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "moneyman0000thom_o7l7",
+        "title": "The Moneyman",
+        "normalized_title": "the moneyman",
+        "authors": [
+          "Thomas B. Costain"
+        ],
+        "publisher": "Doubleday & Company, Inc",
+        "published_date": "1947-01-01T00:00:00Z",
+        "published_year": 1947,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/moneyman0000thom_o7l7",
+        "canonical_url": "https://archive.org/details/moneyman0000thom_o7l7",
+        "source_url": "https://archive.org/details/moneyman0000thom_o7l7",
+        "issued": null,
+        "processed_key": "source:internet_archive:moneyman0000thom_o7l7"
+      }
+    ],
+    "1307": [
+      {
+        "source": "internet_archive",
+        "external_id": "bwb_C0-CEK-538",
+        "title": "Unknown",
+        "normalized_title": "unknown",
+        "authors": [
+          "Various"
+        ],
+        "publisher": "",
+        "published_date": "1972-01-01T00:00:00Z",
+        "published_year": 1972,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/bwb_C0-CEK-538",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/bwb_C0-CEK-538",
+        "issued": null,
+        "processed_key": "source:internet_archive:bwb_C0-CEK-538"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "bwb_S0-CRX-993",
+        "title": "unknown",
+        "normalized_title": "unknown",
+        "authors": [
+          "various"
+        ],
+        "publisher": "",
+        "published_date": "1978-01-01T00:00:00Z",
+        "published_year": 1978,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/bwb_S0-CRX-993",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/bwb_S0-CRX-993",
+        "issued": null,
+        "processed_key": "source:internet_archive:bwb_S0-CRX-993"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "bwb_S0-DQQ-683",
+        "title": "unknown",
+        "normalized_title": "unknown",
+        "authors": [
+          "various"
+        ],
+        "publisher": "",
+        "published_date": "1955-01-01T00:00:00Z",
+        "published_year": 1955,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/bwb_S0-DQQ-683",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/bwb_S0-DQQ-683",
+        "issued": null,
+        "processed_key": "source:internet_archive:bwb_S0-DQQ-683"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "unknown0000vari_g8x9",
+        "title": "UNKNOWN",
+        "normalized_title": "unknown",
+        "authors": [
+          "Various"
+        ],
+        "publisher": "",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/unknown0000vari_g8x9",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/unknown0000vari_g8x9",
+        "issued": null,
+        "processed_key": "source:internet_archive:unknown0000vari_g8x9"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "unknown0000vari_u4j7",
+        "title": "unknown",
+        "normalized_title": "unknown",
+        "authors": [
+          "various"
+        ],
+        "publisher": "",
+        "published_date": "1946-01-01T00:00:00Z",
+        "published_year": 1946,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/unknown0000vari_u4j7",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/unknown0000vari_u4j7",
+        "issued": null,
+        "processed_key": "source:internet_archive:unknown0000vari_u4j7"
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "unknown0000vari_v2q1",
+        "title": "Unknown",
+        "normalized_title": "unknown",
+        "authors": [
+          "Various"
+        ],
+        "publisher": "",
+        "published_date": "1956-01-01T00:00:00Z",
+        "published_year": 1956,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/unknown0000vari_v2q1",
+        "canonical_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "source_url": "https://archive.org/details/unknown0000vari_v2q1",
+        "issued": null,
+        "processed_key": "source:internet_archive:unknown0000vari_v2q1"
+      }
+    ],
+    "2005": [
+      {
+        "source": "gutenberg",
+        "external_id": "20",
+        "title": "Paradise Lost",
+        "normalized_title": "paradise lost",
+        "authors": [
+          "Milton, John, 1608-1674"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fall of man -- Poetry",
+          "Adam (Biblical figure) -- Poetry",
+          "Eve (Biblical figure) -- Poetry",
+          "Bible. Genesis -- History of Biblical events -- Poetry"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/20",
+        "canonical_url": "https://www.gutenberg.org/ebooks/20",
+        "source_url": "https://www.gutenberg.org/ebooks/20",
+        "issued": "1991-10-01",
+        "processed_key": "source:gutenberg:20"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "26",
+        "title": "Paradise Lost",
+        "normalized_title": "paradise lost",
+        "authors": [
+          "Milton, John, 1608-1674"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fall of man -- Poetry",
+          "Adam (Biblical figure) -- Poetry",
+          "Eve (Biblical figure) -- Poetry",
+          "Bible. Genesis -- History of Biblical events -- Poetry"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/26",
+        "canonical_url": "https://www.gutenberg.org/ebooks/20",
+        "source_url": "https://www.gutenberg.org/ebooks/26",
+        "issued": "1992-02-01",
+        "processed_key": "source:gutenberg:26"
+      }
+    ],
+    "2011": [
+      {
+        "source": "gutenberg",
+        "external_id": "107",
+        "title": "Far from the Madding Crowd",
+        "normalized_title": "far from the madding crowd",
+        "authors": [
+          "Hardy, Thomas, 1840-1928"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic fiction",
+          "Love stories",
+          "Triangles (Interpersonal relations) -- Fiction",
+          "Pastoral fiction",
+          "Farm life -- Fiction",
+          "Women farmers -- Fiction",
+          "Wessex (England) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/107",
+        "canonical_url": "https://www.gutenberg.org/ebooks/27",
+        "source_url": "https://www.gutenberg.org/ebooks/107",
+        "issued": "1994-02-01",
+        "processed_key": "source:gutenberg:107"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "27",
+        "title": "Far from the Madding Crowd",
+        "normalized_title": "far from the madding crowd",
+        "authors": [
+          "Hardy, Thomas, 1840-1928"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic fiction",
+          "Love stories",
+          "Triangles (Interpersonal relations) -- Fiction",
+          "Pastoral fiction",
+          "Farm life -- Fiction",
+          "Women farmers -- Fiction",
+          "Wessex (England) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/27",
+        "canonical_url": "https://www.gutenberg.org/ebooks/27",
+        "source_url": "https://www.gutenberg.org/ebooks/27",
+        "issued": "1992-03-01",
+        "processed_key": "source:gutenberg:27"
+      }
+    ],
+    "2026": [
+      {
+        "source": "gutenberg",
+        "external_id": "42",
+        "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+        "normalized_title": "the strange case of dr jekyll and mr hyde",
+        "authors": [
+          "Stevenson, Robert Louis, 1850-1894"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Science fiction",
+          "Horror tales",
+          "London (England) -- Fiction",
+          "Physicians -- Fiction",
+          "Psychological fiction",
+          "Self-experimentation in medicine -- Fiction",
+          "Multiple personality -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/42",
+        "canonical_url": "https://www.gutenberg.org/ebooks/42",
+        "source_url": "https://www.gutenberg.org/ebooks/42",
+        "issued": "1992-10-01",
+        "processed_key": "source:gutenberg:42"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "43",
+        "title": "The strange case of Dr. Jekyll and Mr. Hyde",
+        "normalized_title": "the strange case of dr jekyll and mr hyde",
+        "authors": [
+          "Stevenson, Robert Louis, 1850-1894"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Science fiction",
+          "Horror tales",
+          "London (England) -- Fiction",
+          "Physicians -- Fiction",
+          "Psychological fiction",
+          "Self-experimentation in medicine -- Fiction",
+          "Multiple personality -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/43",
+        "canonical_url": "https://www.gutenberg.org/ebooks/42",
+        "source_url": "https://www.gutenberg.org/ebooks/43",
+        "issued": "2008-06-27",
+        "processed_key": "source:gutenberg:43"
+      }
+    ],
+    "2053": [
+      {
+        "source": "gutenberg",
+        "external_id": "463",
+        "title": "The Red Badge of Courage: An Episode of the American Civil War",
+        "normalized_title": "the red badge of courage an episode of the american civil war",
+        "authors": [
+          "Crane, Stephen, 1871-1900"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Historical fiction",
+          "War stories",
+          "United States -- History -- Civil War, 1861-1865 -- Fiction",
+          "Virginia -- History -- Civil War, 1861-1865 -- Fiction",
+          "Chancellorsville, Battle of, Chancellorsville, Va., 1863 -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/463",
+        "canonical_url": "https://www.gutenberg.org/ebooks/73",
+        "source_url": "https://www.gutenberg.org/ebooks/463",
+        "issued": "1996-03-01",
+        "processed_key": "source:gutenberg:463"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "73",
+        "title": "The Red Badge of Courage: An Episode of the American Civil War",
+        "normalized_title": "the red badge of courage an episode of the american civil war",
+        "authors": [
+          "Crane, Stephen, 1871-1900"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Historical fiction",
+          "War stories",
+          "United States -- History -- Civil War, 1861-1865 -- Fiction",
+          "Virginia -- History -- Civil War, 1861-1865 -- Fiction",
+          "Chancellorsville, Battle of, Chancellorsville, Va., 1863 -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/73",
+        "canonical_url": "https://www.gutenberg.org/ebooks/73",
+        "source_url": "https://www.gutenberg.org/ebooks/73",
+        "issued": "1993-07-01",
+        "processed_key": "source:gutenberg:73"
+      }
+    ],
+    "2077": [
+      {
+        "source": "gutenberg",
+        "external_id": "201",
+        "title": "Flatland: A Romance of Many Dimensions",
+        "normalized_title": "flatland a romance of many dimensions",
+        "authors": [
+          "Abbott, Edwin Abbott, 1838-1926"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fourth dimension"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/201",
+        "canonical_url": "https://www.gutenberg.org/ebooks/97",
+        "source_url": "https://www.gutenberg.org/ebooks/201",
+        "issued": "1995-01-01",
+        "processed_key": "source:gutenberg:201"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "97",
+        "title": "Flatland: A Romance of Many Dimensions",
+        "normalized_title": "flatland a romance of many dimensions",
+        "authors": [
+          "Abbott, Edwin Abbott, 1838-1926"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fourth dimension"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/97",
+        "canonical_url": "https://www.gutenberg.org/ebooks/97",
+        "source_url": "https://www.gutenberg.org/ebooks/97",
+        "issued": "1994-01-01",
+        "processed_key": "source:gutenberg:97"
+      }
+    ],
+    "2087": [
+      {
+        "source": "gutenberg",
+        "external_id": "108",
+        "title": "The Return of Sherlock Holmes",
+        "normalized_title": "the return of sherlock holmes",
+        "authors": [
+          "Doyle, Arthur Conan, 1859-1930"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Holmes, Sherlock (Fictitious character) -- Fiction",
+          "Private investigators -- England -- Fiction",
+          "Detective and mystery stories, English"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/108",
+        "canonical_url": "https://www.gutenberg.org/ebooks/108",
+        "source_url": "https://www.gutenberg.org/ebooks/108",
+        "issued": "2006-03-08",
+        "processed_key": "source:gutenberg:108"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "221",
+        "title": "The Return of Sherlock Holmes",
+        "normalized_title": "the return of sherlock holmes",
+        "authors": [
+          "Doyle, Arthur Conan, 1859-1930"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Holmes, Sherlock (Fictitious character) -- Fiction",
+          "Private investigators -- England -- Fiction",
+          "Detective and mystery stories, English"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/221",
+        "canonical_url": "https://www.gutenberg.org/ebooks/108",
+        "source_url": "https://www.gutenberg.org/ebooks/221",
+        "issued": "1995-02-01",
+        "processed_key": "source:gutenberg:221"
+      }
+    ],
+    "2094": [
+      {
+        "source": "gutenberg",
+        "external_id": "117",
+        "title": "Symphony No. 5 in C minor Opus 67",
+        "normalized_title": "symphony no 5 in c minor opus 67",
+        "authors": [
+          "Beethoven, Ludwig van, 1770-1827"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Music"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/117",
+        "canonical_url": "https://www.gutenberg.org/ebooks/117",
+        "source_url": "https://www.gutenberg.org/ebooks/117",
+        "issued": "1994-03-01",
+        "processed_key": "source:gutenberg:117"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "156",
+        "title": "Symphony No. 5 in C minor, Opus 67",
+        "normalized_title": "symphony no 5 in c minor opus 67",
+        "authors": [
+          "Beethoven, Ludwig van, 1770-1827"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Music"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/156",
+        "canonical_url": "https://www.gutenberg.org/ebooks/117",
+        "source_url": "https://www.gutenberg.org/ebooks/156",
+        "issued": "1994-08-01",
+        "processed_key": "source:gutenberg:156"
+      }
+    ],
+    "2099": [
+      {
+        "source": "gutenberg",
+        "external_id": "123",
+        "title": "At the Earth's Core",
+        "normalized_title": "at the earth s core",
+        "authors": [
+          "Burroughs, Edgar Rice, 1875-1950"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Science fiction",
+          "Fantasy fiction",
+          "Adventure stories",
+          "Earth (Planet) -- Core -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/123",
+        "canonical_url": "https://www.gutenberg.org/ebooks/123",
+        "source_url": "https://www.gutenberg.org/ebooks/123",
+        "issued": "1994-04-01",
+        "processed_key": "source:gutenberg:123"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "545",
+        "title": "At the Earth's Core",
+        "normalized_title": "at the earth s core",
+        "authors": [
+          "Burroughs, Edgar Rice, 1875-1950"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Science fiction",
+          "Fantasy fiction",
+          "Adventure stories",
+          "Earth (Planet) -- Core -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/545",
+        "canonical_url": "https://www.gutenberg.org/ebooks/123",
+        "source_url": "https://www.gutenberg.org/ebooks/545",
+        "issued": "1996-06-01",
+        "processed_key": "source:gutenberg:545"
+      }
+    ],
+    "2169": [
+      {
+        "source": "gutenberg",
+        "external_id": "219",
+        "title": "Heart of Darkness",
+        "normalized_title": "heart of darkness",
+        "authors": [
+          "Conrad, Joseph, 1857-1924"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Africa -- Fiction",
+          "Europeans -- Africa -- Fiction",
+          "Trading posts -- Fiction",
+          "Degeneration -- Fiction",
+          "Imperialism -- Fiction",
+          "Psychological fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/219",
+        "canonical_url": "https://www.gutenberg.org/ebooks/219",
+        "source_url": "https://www.gutenberg.org/ebooks/219",
+        "issued": "2006-01-09",
+        "processed_key": "source:gutenberg:219"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "526",
+        "title": "Heart of Darkness",
+        "normalized_title": "heart of darkness",
+        "authors": [
+          "Conrad, Joseph, 1857-1924"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Africa -- Fiction",
+          "Europeans -- Africa -- Fiction",
+          "Trading posts -- Fiction",
+          "Degeneration -- Fiction",
+          "Imperialism -- Fiction",
+          "Psychological fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/526",
+        "canonical_url": "https://www.gutenberg.org/ebooks/219",
+        "source_url": "https://www.gutenberg.org/ebooks/526",
+        "issued": "2006-01-09",
+        "processed_key": "source:gutenberg:526"
+      }
+    ],
+    "2178": [
+      {
+        "source": "gutenberg",
+        "external_id": "229",
+        "title": "The Bucolics and Eclogues",
+        "normalized_title": "the bucolics and eclogues",
+        "authors": [
+          "Virgil, 71 BCE-20 BCE"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "la",
+        "isbns": [],
+        "categories": [
+          "Country life -- Rome -- Poetry",
+          "Pastoral poetry, Latin"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/229",
+        "canonical_url": "https://www.gutenberg.org/ebooks/229",
+        "source_url": "https://www.gutenberg.org/ebooks/229",
+        "issued": "1995-03-01",
+        "processed_key": "source:gutenberg:229"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "230",
+        "title": "The Bucolics and Eclogues",
+        "normalized_title": "the bucolics and eclogues",
+        "authors": [
+          "Virgil, 71 BCE-20 BCE"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Pastoral poetry, Latin -- Translations into English",
+          "Country life -- Rome -- Poetry"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/230",
+        "canonical_url": "https://www.gutenberg.org/ebooks/229",
+        "source_url": "https://www.gutenberg.org/ebooks/230",
+        "issued": "1995-03-01",
+        "processed_key": "source:gutenberg:230"
+      }
+    ],
+    "2660": [
+      {
+        "source": "gutenberg",
+        "external_id": "731",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 1",
+        "normalized_title": "history of the decline and fall of the roman empire volume 1",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/731",
+        "canonical_url": "https://www.gutenberg.org/ebooks/731",
+        "source_url": "https://www.gutenberg.org/ebooks/731",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:731"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "890",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 1",
+        "normalized_title": "history of the decline and fall of the roman empire volume 1",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/890",
+        "canonical_url": "https://www.gutenberg.org/ebooks/731",
+        "source_url": "https://www.gutenberg.org/ebooks/890",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:890"
+      }
+    ],
+    "2661": [
+      {
+        "source": "gutenberg",
+        "external_id": "732",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 2",
+        "normalized_title": "history of the decline and fall of the roman empire volume 2",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/732",
+        "canonical_url": "https://www.gutenberg.org/ebooks/732",
+        "source_url": "https://www.gutenberg.org/ebooks/732",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:732"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "891",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 2",
+        "normalized_title": "history of the decline and fall of the roman empire volume 2",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/891",
+        "canonical_url": "https://www.gutenberg.org/ebooks/732",
+        "source_url": "https://www.gutenberg.org/ebooks/891",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:891"
+      }
+    ],
+    "2662": [
+      {
+        "source": "gutenberg",
+        "external_id": "733",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 3",
+        "normalized_title": "history of the decline and fall of the roman empire volume 3",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/733",
+        "canonical_url": "https://www.gutenberg.org/ebooks/733",
+        "source_url": "https://www.gutenberg.org/ebooks/733",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:733"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "892",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 3",
+        "normalized_title": "history of the decline and fall of the roman empire volume 3",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/892",
+        "canonical_url": "https://www.gutenberg.org/ebooks/733",
+        "source_url": "https://www.gutenberg.org/ebooks/892",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:892"
+      }
+    ],
+    "2663": [
+      {
+        "source": "gutenberg",
+        "external_id": "734",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 4",
+        "normalized_title": "history of the decline and fall of the roman empire volume 4",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/734",
+        "canonical_url": "https://www.gutenberg.org/ebooks/734",
+        "source_url": "https://www.gutenberg.org/ebooks/734",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:734"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "893",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 4",
+        "normalized_title": "history of the decline and fall of the roman empire volume 4",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/893",
+        "canonical_url": "https://www.gutenberg.org/ebooks/734",
+        "source_url": "https://www.gutenberg.org/ebooks/893",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:893"
+      }
+    ],
+    "2664": [
+      {
+        "source": "gutenberg",
+        "external_id": "735",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 5",
+        "normalized_title": "history of the decline and fall of the roman empire volume 5",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/735",
+        "canonical_url": "https://www.gutenberg.org/ebooks/735",
+        "source_url": "https://www.gutenberg.org/ebooks/735",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:735"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "894",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 5",
+        "normalized_title": "history of the decline and fall of the roman empire volume 5",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/894",
+        "canonical_url": "https://www.gutenberg.org/ebooks/735",
+        "source_url": "https://www.gutenberg.org/ebooks/894",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:894"
+      }
+    ],
+    "2665": [
+      {
+        "source": "gutenberg",
+        "external_id": "736",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 6",
+        "normalized_title": "history of the decline and fall of the roman empire volume 6",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/736",
+        "canonical_url": "https://www.gutenberg.org/ebooks/736",
+        "source_url": "https://www.gutenberg.org/ebooks/736",
+        "issued": "1996-11-01",
+        "processed_key": "source:gutenberg:736"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "895",
+        "title": "History of the Decline and Fall of the Roman Empire — Volume 6",
+        "normalized_title": "history of the decline and fall of the roman empire volume 6",
+        "authors": [
+          "Gibbon, Edward, 1737-1794",
+          "Milman, Henry Hart, 1791-1868 [Commentator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+          "Byzantine Empire -- History -- To 527"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/895",
+        "canonical_url": "https://www.gutenberg.org/ebooks/736",
+        "source_url": "https://www.gutenberg.org/ebooks/895",
+        "issued": "2008-06-07",
+        "processed_key": "source:gutenberg:895"
+      }
+    ],
+    "2750": [
+      {
+        "source": "gutenberg",
+        "external_id": "826",
+        "title": "Latin Vulgate, Esther: Liber Esther",
+        "normalized_title": "latin vulgate esther liber esther",
+        "authors": [
+          "Anonymous"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "la",
+        "isbns": [],
+        "categories": [
+          "Bible. Esther"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/826",
+        "canonical_url": "https://www.gutenberg.org/ebooks/826",
+        "source_url": "https://www.gutenberg.org/ebooks/826",
+        "issued": "1997-02-01",
+        "processed_key": "source:gutenberg:826"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "827",
+        "title": "Latin Vulgate, Esther: Liber Esther",
+        "normalized_title": "latin vulgate esther liber esther",
+        "authors": [
+          "Anonymous"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "la",
+        "isbns": [],
+        "categories": [
+          "Bible. Esther"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/827",
+        "canonical_url": "https://www.gutenberg.org/ebooks/826",
+        "source_url": "https://www.gutenberg.org/ebooks/827",
+        "issued": "1997-02-01",
+        "processed_key": "source:gutenberg:827"
+      }
+    ]
+  },
+  "shared": {
+    "8": [
+      {
+        "source": "google_books",
+        "external_id": "6vGiDwAAQBAJ",
+        "title": "The Picture of Dorian Gray",
+        "normalized_title": "the picture of dorian gray",
+        "authors": [
+          "Oscar Wilde"
+        ],
+        "publisher": "Lulu.com",
+        "published_date": "2019-07-12",
+        "published_year": 2019,
+        "description": "The Picture of Dorian Gray is the only published novel by Oscar Wilde, appearing as the lead story in Lippincott's Monthly Magazine on 20 June 1890, printed as the July 1890 issue. The magazine's editors feared the story was indecent as submitted, so they censored roughly 500 words, without Wilde's knowledge, before publication. But even with that, the story was still greeted with outrage by British reviewers, some of whom suggested that Wilde should be prosecuted on moral grounds, leading Wilde to defend the novel aggressively in letters to the British press. Today, Wilde's fin de siècle novella is considered a classic. This new edition from Immortal Books includes footnotes and images.",
+        "page_count": 188,
+        "language": "en",
+        "isbns": [
+          "9780359788330"
+        ],
+        "categories": [
+          "Fiction"
+        ],
+        "url": "http://books.google.ru/books?id=6vGiDwAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=6vGiDwAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=6vGiDwAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:6vGiDwAAQBAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "174",
+        "title": "The Picture of Dorian Gray",
+        "normalized_title": "the picture of dorian gray",
+        "authors": [
+          "Wilde, Oscar, 1854-1900"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic fiction",
+          "Supernatural -- Fiction",
+          "Conduct of life -- Fiction",
+          "Portraits -- Fiction",
+          "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+          "London (England) -- History -- 1800-1950 -- Fiction",
+          "Appearance (Philosophy) -- Fiction",
+          "Paranormal fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/174",
+        "canonical_url": "http://books.google.ru/books?id=6vGiDwAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/174",
+        "issued": "1994-10-01",
+        "processed_key": "source:google_books:6vGiDwAAQBAJ"
+      }
+    ],
+    "12": [
+      {
+        "source": "google_books",
+        "external_id": "3oSqDwAAQBAJ",
+        "title": "Oliver Twist",
+        "normalized_title": "oliver twist",
+        "authors": [
+          "Charles Dickens"
+        ],
+        "publisher": "Jaico Publishing House",
+        "published_date": "2019-01-01",
+        "published_year": 2019,
+        "description": "JAICO ILLUSTARTED CLASSICS SERIES is a collection of beloved children’s classics read by generations all over the world. Rich with adventures and thrills, these immortal stories with vivid illustrations are designed to delight young readers. IN A RAMSHACKLE workhouse of a parish in England, a baby boy was born to a woman who died in childbirth. The boy was named OLIVER TWIST. He spent a sad childhood in abject misery in various workhouses. At the age of twelve, he runs away to London where he is picked up by a notorious criminal, Fagin, a mastermind at house breaking, pickpocketing and petty thievery. He teaches Oliver all these evil deeds. But a kind-hearted gentleman robbed by Fagin sympathizes with the plight of Oliver and helps him to find a family, his inheritance and above all Oliver’s true identity. CHARLES DICKENS was born in a little house in Landport, Portsea, England. The second of eight children, he grew up in a family frequently beset by financial insecurity. When the family fortunes improved, Dickens went back to school, after which he became an office boy, a freelance reporter, and finally an author.",
+        "page_count": 220,
+        "language": "en",
+        "isbns": [
+          "9789388423038"
+        ],
+        "categories": [
+          "Fiction"
+        ],
+        "url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "canonical_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "source_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:3oSqDwAAQBAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "730",
+        "title": "Oliver Twist",
+        "normalized_title": "oliver twist",
+        "authors": [
+          "Dickens, Charles, 1812-1870"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Orphans -- Fiction",
+          "London (England) -- Fiction",
+          "Bildungsromans",
+          "Boys -- Fiction",
+          "Criminals -- Fiction",
+          "Kidnapping victims -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/730",
+        "canonical_url": "https://play.google.com/store/books/details?id=3oSqDwAAQBAJ&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/730",
+        "issued": "1996-11-01",
+        "processed_key": "source:gutenberg:730"
+      }
+    ],
+    "21": [
+      {
+        "source": "google_books",
+        "external_id": "QR9rEQAAQBAJ",
+        "title": "White fang",
+        "normalized_title": "white fang",
+        "authors": [
+          "Jack London"
+        ],
+        "publisher": "W. Books",
+        "published_date": "2025-07-03",
+        "published_year": 2025,
+        "description": "In ush.the wild Yukon Territory, a fierce wolf-dog struggles to survive the harsh wilderness. Born of a wolf and raised among men, White Fang learns the brutal laws of nature and the cruelty of mankind. But amidst the violence, a glimmer of hope shines through when he encounters kindness for the first time. Will White Fang find his place in a world of man and beast, or be consumed by the savage forces around him?",
+        "page_count": 171,
+        "language": "en",
+        "isbns": [
+          "9786552942296"
+        ],
+        "categories": [
+          "Fiction"
+        ],
+        "url": "https://play.google.com/store/books/details?id=QR9rEQAAQBAJ&source=gbs_api",
+        "canonical_url": "https://play.google.com/store/books/details?id=QR9rEQAAQBAJ&source=gbs_api",
+        "source_url": "https://play.google.com/store/books/details?id=QR9rEQAAQBAJ&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:QR9rEQAAQBAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "910",
+        "title": "White Fang",
+        "normalized_title": "white fang",
+        "authors": [
+          "London, Jack, 1876-1916"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Wolfdogs -- Fiction",
+          "Adventure stories",
+          "Canada, Northern -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/910",
+        "canonical_url": "https://play.google.com/store/books/details?id=QR9rEQAAQBAJ&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/910",
+        "issued": "1997-05-01",
+        "processed_key": "source:google_books:QR9rEQAAQBAJ"
+      }
+    ],
+    "38": [
+      {
+        "source": "google_books",
+        "external_id": "MWFmzgEACAAJ",
+        "title": "Wuthering Heights",
+        "normalized_title": "wuthering heights",
+        "authors": [
+          "Emily Brontë"
+        ],
+        "publisher": "",
+        "published_date": "2021-04-17",
+        "published_year": 2021,
+        "description": "Perhaps the most haunting and tragic love story ever written, Wuthering Heights is the tale of Heathcliff, a brooding, troubled orphan, and his doomed love for Catherine Earnshaw. His desire for her leads him to madness, however, when Catherine is made to marry a wealthy lord, sending Heathcliff on a life-long quest to avenge himself upon those who stole his only love and his life. In this gripping chronicle of the never-ending conflict between the heart and the mind - and the pain and passion of true romance.",
+        "page_count": 464,
+        "language": "en",
+        "isbns": [
+          "9798559817811"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=MWFmzgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=MWFmzgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=MWFmzgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:MWFmzgEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "768",
+        "title": "Wuthering Heights",
+        "normalized_title": "wuthering heights",
+        "authors": [
+          "Brontë, Emily, 1818-1848"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Revenge -- Fiction",
+          "Psychological fiction",
+          "Rejection (Psychology) -- Fiction",
+          "Love stories",
+          "Domestic fiction",
+          "Yorkshire (England) -- Fiction",
+          "Foundlings -- Fiction",
+          "Rural families -- Fiction",
+          "Heathcliff (Fictitious character : Brontë) -- Fiction",
+          "Triangles (Interpersonal relations) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/768",
+        "canonical_url": "http://books.google.ru/books?id=MWFmzgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/768",
+        "issued": "1996-12-01",
+        "processed_key": "source:google_books:MWFmzgEACAAJ"
+      }
+    ],
+    "46": [
+      {
+        "source": "google_books",
+        "external_id": "7Hv2zQEACAAJ",
+        "title": "The Life and Adventures of Robinson Crusoe",
+        "normalized_title": "the life and adventures of robinson crusoe",
+        "authors": [
+          "Daniel Defoe"
+        ],
+        "publisher": "Independently Published",
+        "published_date": "2020-09-25",
+        "published_year": 2020,
+        "description": "Escape the Island of Despair with Robinson Crusoe!Pirates, shipwrecks, and being stranded on an island doesn't stop Robinson Crusoe in his quest for adventure on the high seas. Originally presented as a true account, Daniel Defoe's novel made quite a stir in 1719 and became one of the most widely published books in history, spawning enough imitations that it inspired its own genre, the Robinsonade. Bound in a beautiful cloth cover with full-color illustrations inside and foil stamping on the front, this exciting volume in our Illustrated Classics series will be a welcome addition to any home library.",
+        "page_count": 332,
+        "language": "en",
+        "isbns": [
+          "9798690458850"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=7Hv2zQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=7Hv2zQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=7Hv2zQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:7Hv2zQEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "521",
+        "title": "The Life and Adventures of Robinson Crusoe",
+        "normalized_title": "the life and adventures of robinson crusoe",
+        "authors": [
+          "Defoe, Daniel, 1661?-1731"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Shipwreck survival -- Fiction",
+          "Islands -- Fiction",
+          "Crusoe, Robinson (Fictitious character) -- Fiction",
+          "Atlantic Ocean -- Fiction",
+          "Adventure stories",
+          "Castaways -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/521",
+        "canonical_url": "http://books.google.ru/books?id=7Hv2zQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/521",
+        "issued": "1996-05-01",
+        "processed_key": "source:google_books:7Hv2zQEACAAJ"
+      }
+    ],
+    "54": [
+      {
+        "source": "google_books",
+        "external_id": "netutAEACAAJ",
+        "title": "The Jungle Book",
+        "normalized_title": "the jungle book",
+        "authors": [
+          "Rudyard Kipling"
+        ],
+        "publisher": "",
+        "published_date": "2017-08-12",
+        "published_year": 2017,
+        "description": "The Jungle Book (1894) is a collection of stories written by Rudyard Kipling.The tales in the book (and also those in The Second Jungle Book which followed in 1895, and which includes five further stories about Mowgli) are fables, using animals in an anthropomorphic manner to give moral lessons. The verses of The Law of the Jungle, for example, lay down rules for the safety of individuals, families and communities. Kipling put in them nearly everything he knew or \"heard or dreamed about the Indian jungle.",
+        "page_count": 140,
+        "language": "en",
+        "isbns": [
+          "9781974238224"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=netutAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=netutAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=netutAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:netutAEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "236",
+        "title": "The Jungle Book",
+        "normalized_title": "the jungle book",
+        "authors": [
+          "Kipling, Rudyard, 1865-1936"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Short stories",
+          "Animals -- Fiction",
+          "Jungles -- Fiction",
+          "India -- Fiction",
+          "Jungle animals -- Fiction",
+          "Mowgli (Fictitious character) -- Fiction",
+          "Adventure stories, English",
+          "Feral children -- Fiction",
+          "India -- History -- 19th century -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/236",
+        "canonical_url": "http://books.google.ru/books?id=netutAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/236",
+        "issued": "2006-01-16",
+        "processed_key": "source:google_books:netutAEACAAJ"
+      }
+    ],
+    "58": [
+      {
+        "source": "google_books",
+        "external_id": "jx0ZEAAAQBAJ",
+        "title": "The Wind in the Willows",
+        "normalized_title": "the wind in the willows",
+        "authors": [
+          "Kenneth Grahame"
+        ],
+        "publisher": "Standard Ebooks",
+        "published_date": "2015-10-30T23:56:40Z",
+        "published_year": 2015,
+        "description": "Four animals adventure through the bucolic English countryside.",
+        "page_count": 194,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fiction"
+        ],
+        "url": "http://books.google.ru/books?id=jx0ZEAAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=jx0ZEAAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=jx0ZEAAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:jx0ZEAAAQBAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "289",
+        "title": "The Wind in the Willows",
+        "normalized_title": "the wind in the willows",
+        "authors": [
+          "Grahame, Kenneth, 1859-1932"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fantasy fiction",
+          "Animals -- Fiction",
+          "Humorous stories",
+          "England -- Fiction",
+          "Friendship -- Fiction",
+          "Pastoral fiction",
+          "Country life -- Fiction",
+          "River life -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/289",
+        "canonical_url": "http://books.google.ru/books?id=jx0ZEAAAQBAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/289",
+        "issued": "1995-07-01",
+        "processed_key": "source:google_books:jx0ZEAAAQBAJ"
+      }
+    ],
+    "65": [
+      {
+        "source": "google_books",
+        "external_id": "x-1VtAEACAAJ",
+        "title": "The Memoirs of Sherlock Holmes",
+        "normalized_title": "the memoirs of sherlock holmes",
+        "authors": [
+          "Arthur Conan Doyle"
+        ],
+        "publisher": "Wingspan Press",
+        "published_date": "2008-11",
+        "published_year": 2008,
+        "description": "First serialized in 1887 in London magazines, Sherlock Holmes remains the greatest detective of all time. He was an instant hit with the public with his incisive mind and fearless approach to the truth. At a time when forensic science was just beginning to emerge, Holmes became the master of arcane knowledge and the criminal mind. His stunning leaps of deduction were the bane of England's evildoers and the envy of Scotland Yard. Arthur Conan Doyle killed Holmes off in 1891 when he tired of writing the stories, but public demand forced him to revive his hero shortly thereafter, and he continued with further adventures until 1927. Doyle wrote four Sherlock Holmes novels, and his short stories have been collected into five anthologies. Published over an astounding forty years, from A Study in Scarlet in 1887, to his final short stories published between 1921 and 1927, Holmes continues to thrill today. His name still evokes a vision of the smoking pipe and deerstalker hat, and remains synonymous with clever deduction and the ability to ferret out the truth from a maze of conflicting evidence. Enjoy all of Sherlock Holme's exploits in WingSpan Classic books. The Adventures of Sherlock Holmes The Memoirs of Sherlock Holmes The Return of Sherlock Holmes A Study in Scarlet The Sign of The Four The Hound of the Baskervilles The Valley of Fear His Last Bow The Case-Book of Sherlock Holmes",
+        "page_count": 228,
+        "language": "en",
+        "isbns": [
+          "9781595948045"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=x-1VtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=x-1VtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=x-1VtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:x-1VtAEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "834",
+        "title": "The Memoirs of Sherlock Holmes",
+        "normalized_title": "the memoirs of sherlock holmes",
+        "authors": [
+          "Doyle, Arthur Conan, 1859-1930"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Holmes, Sherlock (Fictitious character) -- Fiction",
+          "Private investigators -- England -- Fiction",
+          "Detective and mystery stories, English"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/834",
+        "canonical_url": "http://books.google.ru/books?id=x-1VtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/834",
+        "issued": "1997-03-01",
+        "processed_key": "source:google_books:x-1VtAEACAAJ"
+      }
+    ],
+    "81": [
+      {
+        "source": "google_books",
+        "external_id": "qzSZuQAACAAJ",
+        "title": "On the Nature of Things",
+        "normalized_title": "on the nature of things",
+        "authors": [
+          "Titus Lucretius Carus"
+        ],
+        "publisher": "Tredition Classics",
+        "published_date": "2011-11",
+        "published_year": 2011,
+        "description": "This book is part of the TREDITION CLASSICS series. The creators of this series are united by passion for literature and driven by the intention of making all public domain books available in printed format again - worldwide. At tredition we believe that a great book never goes out of style. Several mostly non-profit literature projects provide content to tredition. To support their good work, tredition donates a portion of the proceeds from each sold copy. As a reader of a TREDITION CLASSICS book, you support our mission to save many of the amazing works of world literature from oblivion.",
+        "page_count": 198,
+        "language": "en",
+        "isbns": [
+          "9783842438675"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:qzSZuQAACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "785",
+        "title": "On the Nature of Things",
+        "normalized_title": "on the nature of things",
+        "authors": [
+          "Lucretius Carus, Titus, 95? BCE-50? BCE",
+          "Leonard, William Ellery, 1876-1944 [Translator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic poetry, Latin -- Translations into English",
+          "Philosophy, Ancient -- Poetry"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/785",
+        "canonical_url": "http://books.google.ru/books?id=qzSZuQAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/785",
+        "issued": "1997-01-01",
+        "processed_key": "source:gutenberg:785"
+      }
+    ],
+    "83": [
+      {
+        "source": "google_books",
+        "external_id": "ppC2MwEACAAJ",
+        "title": "Peter Pan",
+        "normalized_title": "peter pan",
+        "authors": [
+          "James Matthew Barrie"
+        ],
+        "publisher": "",
+        "published_date": "2011",
+        "published_year": 2011,
+        "description": "Welcome to the world of miniature books! Experience the true meaning of a miniature book. It is not just about the size! These books will impress you with their readability and perfect quality right down to the last detail. Features: Unabridged original text; Complete new typesetting for an optimum of readability; Hardcover books with slipcases; Standard & Limited Edition gilt-edged editions available.",
+        "page_count": 508,
+        "language": "en",
+        "isbns": [
+          "9783861841845"
+        ],
+        "categories": [
+          "Fantasy fiction"
+        ],
+        "url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:ppC2MwEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "16",
+        "title": "Peter Pan",
+        "normalized_title": "peter pan",
+        "authors": [
+          "Barrie, J. M. (James Matthew), 1860-1937"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fantasy literature",
+          "Peter Pan (Fictitious character) -- Fiction",
+          "Never-Never Land (Imaginary place) -- Fiction",
+          "Pirates -- Fiction",
+          "Fairies -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/16",
+        "canonical_url": "http://books.google.ru/books?id=ppC2MwEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/16",
+        "issued": "2008-06-25",
+        "processed_key": "source:gutenberg:16"
+      }
+    ],
+    "92": [
+      {
+        "source": "google_books",
+        "external_id": "qa2EuQEACAAJ",
+        "title": "Middlemarch",
+        "normalized_title": "middlemarch",
+        "authors": [
+          "George Eliot"
+        ],
+        "publisher": "",
+        "published_date": "2018-07-13",
+        "published_year": 2018,
+        "description": "Taking place in the years leading up to the First Reform Bill of 1832, Middlemarch explores nearly every subject of concern to modern life: art, religion, science, politics, self, society, human relationships. Among her characters are some of the most remarkable portraits in English literature: Dorothea Brooke, the heroine, idealistic but naive; Rosamond Vincy, beautiful and egoistic: Edward Casaubon, the dry-as-dust scholar: Tertius Lydgate, the brilliant but morally-flawed physician: the passionate artist Will Ladislaw: and Fred Vincey and Mary Garth, childhood sweethearts whose charming courtship is one of the many humorous elements in the novel's rich comic vein.",
+        "page_count": 688,
+        "language": "en",
+        "isbns": [
+          "9781722931940"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=qa2EuQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=qa2EuQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=qa2EuQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:qa2EuQEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "145",
+        "title": "Middlemarch",
+        "normalized_title": "middlemarch",
+        "authors": [
+          "Eliot, George, 1819-1880"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Didactic fiction",
+          "City and town life -- Fiction",
+          "England -- Fiction",
+          "Young women -- Fiction",
+          "Love stories",
+          "Domestic fiction",
+          "Married people -- Fiction",
+          "Bildungsromans"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/145",
+        "canonical_url": "http://books.google.ru/books?id=qa2EuQEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/145",
+        "issued": "1994-07-01",
+        "processed_key": "source:google_books:qa2EuQEACAAJ"
+      }
+    ],
+    "97": [
+      {
+        "source": "google_books",
+        "external_id": "SjvKswEACAAJ",
+        "title": "A House of Pomegranates",
+        "normalized_title": "a house of pomegranates",
+        "authors": [
+          "Oscar Wilde"
+        ],
+        "publisher": "Createspace Independent Publishing Platform",
+        "published_date": "2018-02-11",
+        "published_year": 2018,
+        "description": "A House of Pomegranates By Oscar Wilde",
+        "page_count": 60,
+        "language": "en",
+        "isbns": [
+          "9781985120518"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=SjvKswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=SjvKswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=SjvKswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:SjvKswEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "873",
+        "title": "A House of Pomegranates",
+        "normalized_title": "a house of pomegranates",
+        "authors": [
+          "Wilde, Oscar, 1854-1900"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Fairy tales",
+          "Children's stories, English",
+          "Short stories, English"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/873",
+        "canonical_url": "http://books.google.ru/books?id=SjvKswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/873",
+        "issued": "1997-04-01",
+        "processed_key": "source:google_books:SjvKswEACAAJ"
+      }
+    ],
+    "106": [
+      {
+        "source": "google_books",
+        "external_id": "8c5gQgAACAAJ",
+        "title": "Bleak House",
+        "normalized_title": "bleak house",
+        "authors": [
+          "Charles Dickens"
+        ],
+        "publisher": "",
+        "published_date": "2004",
+        "published_year": 2004,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [
+          "9781594565502"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=8c5gQgAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "https://www.gutenberg.org/ebooks/1023",
+        "source_url": "http://books.google.ru/books?id=8c5gQgAACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:8c5gQgAACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "1023",
+        "title": "Bleak House",
+        "normalized_title": "bleak house",
+        "authors": [
+          "Dickens, Charles, 1812-1870"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "London (England) -- Fiction",
+          "Inheritance and succession -- Fiction",
+          "Young women -- Fiction",
+          "Domestic fiction",
+          "Bildungsromans",
+          "Guardian and ward -- Fiction",
+          "Illegitimate children -- Fiction",
+          "Legal stories"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/1023",
+        "canonical_url": "https://www.gutenberg.org/ebooks/1023",
+        "source_url": "https://www.gutenberg.org/ebooks/1023",
+        "issued": "1997-08-01",
+        "processed_key": "source:google_books:8c5gQgAACAAJ"
+      }
+    ],
+    "107": [
+      {
+        "source": "google_books",
+        "external_id": "lNTgswEACAAJ",
+        "title": "Dracula",
+        "normalized_title": "dracula",
+        "authors": [
+          "Bram Stoker"
+        ],
+        "publisher": "",
+        "published_date": "2017-06-23",
+        "published_year": 2017,
+        "description": "Dracula is a novel by Irish author Bram Stoker published in 1897, Famous for introducing the character of the vampire Count Dracula, the novel tells the story of Dracula's attempt to move from Transylvania to England so he may find new blood and spread undead curse, and the battle between Dracula and a small group of men and women led by Professor Abraham Van Helsing. Dracula has been assigned to many literary genres including vampire literature, horror fiction, the gothic novel and invasion literature. The novel touches on themes such as the role of women in Victorian culture, sexual conventions, immigration, colonialism, and post-colonialism. Although Stoker did not invent the vampire, he defined its modern form, and the novel has spawned numerous theatrical, film and television interpretations.",
+        "page_count": 220,
+        "language": "en",
+        "isbns": [
+          "9781548300630"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=lNTgswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=lNTgswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=lNTgswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:lNTgswEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "345",
+        "title": "Dracula",
+        "normalized_title": "dracula",
+        "authors": [
+          "Stoker, Bram, 1847-1912"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Horror tales",
+          "Epistolary fiction",
+          "Gothic fiction",
+          "Vampires -- Fiction",
+          "Dracula, Count (Fictitious character) -- Fiction",
+          "Transylvania (Romania) -- Fiction",
+          "Whitby (England) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/345",
+        "canonical_url": "http://books.google.ru/books?id=lNTgswEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/345",
+        "issued": "1995-10-01",
+        "processed_key": "source:google_books:lNTgswEACAAJ"
+      }
+    ],
+    "122": [
+      {
+        "source": "google_books",
+        "external_id": "7yBdtAEACAAJ",
+        "title": "Notes from the Underground",
+        "normalized_title": "notes from the underground",
+        "authors": [
+          "Fyodor Fyodor Dostoyevsky"
+        ],
+        "publisher": "",
+        "published_date": "2017-10-23",
+        "published_year": 2017,
+        "description": "Why buy our paperbacks? Expedited shipping High Quality Paper Made in USA Standard Font size of 10 for all books 30 Days Money Back Guarantee BEWARE of Low-quality sellers Don't buy cheap paperbacks just to save a few dollars. Most of them use low-quality papers & binding. Their pages fall off easily. Some of them even use very small font size of 6 or less to increase their profit margin. It makes their books completely unreadable. How is this book unique? Unabridged (100% Original content) Font adjustments & biography included Illustrated Notes From The Underground by Fyodor Dostoyevsky Notes from Underground, also translated as Notes from the Underground or Letters from the Underworld, is an 1864 novella by Fyodor Dostoyevsky. Notes is considered by many to be the first existentialist novel. It presents itself as an excerpt from the rambling memoirs of a bitter, isolated, unnamed narrator (generally referred to by critics as the Underground Man) who is a retired civil servant living in St. Petersburg. The first part of the story is told in monologue form, or the underground man's diary, and attacks emerging Western philosophy, especially Nikolay Chernyshevsky's What Is to Be Done?. The second part of the book is called \"�propos of the Wet Snow\", and describes certain events that, it seems, are destroying and sometimes renewing the underground man, who acts as a first person, unreliable narrator.",
+        "page_count": 102,
+        "language": "en",
+        "isbns": [
+          "9781975700034"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=7yBdtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=7yBdtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=7yBdtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:7yBdtAEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "600",
+        "title": "Notes from the Underground",
+        "normalized_title": "notes from the underground",
+        "authors": [
+          "Dostoyevsky, Fyodor, 1821-1881",
+          "Garnett, Constance, 1861-1946 [Translator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Political fiction",
+          "Russia -- History -- 1801-1917 -- Fiction",
+          "Russia -- Officials and employees -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/600",
+        "canonical_url": "http://books.google.ru/books?id=7yBdtAEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/600",
+        "issued": "1996-07-01",
+        "processed_key": "source:google_books:7yBdtAEACAAJ"
+      }
+    ],
+    "129": [
+      {
+        "source": "google_books",
+        "external_id": "zo9GrgEACAAJ",
+        "title": "Dorothy and the Wizard in Oz",
+        "normalized_title": "dorothy and the wizard in oz",
+        "authors": [
+          "L. Baum"
+        ],
+        "publisher": "CreateSpace",
+        "published_date": "2015-03-23",
+        "published_year": 2015,
+        "description": "Dorothy is joining Uncle Henry in California at Hugson's Ranch, on their way home from Australia, Dorothy having visited friends in San Francisco. She strikes up an acquaintance with Hugson's nephew and her second cousin, Zeb of Hugson's Ranch. Dorothy, Eureka, her cat and Zeb are riding a buggy being pulled by a cab-horse named Jim when an earthquake starts and opens a crevice beneath them that sends them hurtling into the bowels of the Earth. Dorothy, Eureka, Jim, Zeb, and the buggy alight in the Land of the Mangaboos, a race of vegetable people who accuse them of causing the Rain of Stones, what the Mangaboos call the earthquake because they are beneath the surface of the Earth, and earth instead falls on them. Zeb is surprised by this strange new land, but Dorothy surmises that they are in a fairy country because they are meeting vegetable people and Jim and Eureka are now speaking. Just as they are about to be sentenced to death by the Mangaboos, a hot air balloon falls out of the sky and in the basket is the Wizard of Oz.",
+        "page_count": 150,
+        "language": "en",
+        "isbns": [
+          "9781508993155"
+        ],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:zo9GrgEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "420",
+        "title": "Dorothy and the Wizard in Oz",
+        "normalized_title": "dorothy and the wizard in oz",
+        "authors": [
+          "Baum, L. Frank (Lyman Frank), 1856-1919"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Oz (Imaginary place) -- Juvenile fiction",
+          "Fantasy literature",
+          "Friendship -- Juvenile fiction",
+          "Dragons -- Juvenile fiction",
+          "Cousins -- Juvenile fiction",
+          "Mountains -- Juvenile fiction",
+          "Magic -- Juvenile fiction",
+          "Cats -- Juvenile fiction",
+          "Ranches -- Juvenile fiction",
+          "Earthquakes -- Juvenile fiction",
+          "Kittens -- Juvenile fiction",
+          "Nephews -- Juvenile fiction",
+          "Trials -- Juvenile fiction",
+          "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+          "Wizard of Oz (Fictitious character) -- Juvenile fiction",
+          "Piglets -- Juvenile fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/420",
+        "canonical_url": "http://books.google.ru/books?id=zo9GrgEACAAJ&dq=subject:fiction&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/420",
+        "issued": "1996-02-01",
+        "processed_key": "source:gutenberg:420"
+      }
+    ],
+    "518": [
+      {
+        "source": "google_books",
+        "external_id": "RECcAQAACAAJ",
+        "title": "Hard Times",
+        "normalized_title": "hard times",
+        "authors": [
+          "Charles Dickens"
+        ],
+        "publisher": "",
+        "published_date": "1972",
+        "published_year": 1972,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [],
+        "url": "http://books.google.ru/books?id=RECcAQAACAAJ&dq=subject:education&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "https://www.gutenberg.org/ebooks/786",
+        "source_url": "http://books.google.ru/books?id=RECcAQAACAAJ&dq=subject:education&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:RECcAQAACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "786",
+        "title": "Hard Times",
+        "normalized_title": "hard times",
+        "authors": [
+          "Dickens, Charles, 1812-1870"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "England -- Fiction",
+          "Domestic fiction",
+          "Social problems -- Fiction",
+          "Utilitarianism -- Fiction",
+          "Education -- Fiction",
+          "Political fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/786",
+        "canonical_url": "https://www.gutenberg.org/ebooks/786",
+        "source_url": "https://www.gutenberg.org/ebooks/786",
+        "issued": "1997-01-01",
+        "processed_key": "source:google_books:RECcAQAACAAJ"
+      }
+    ],
+    "1120": [
+      {
+        "source": "internet_archive",
+        "external_id": "treasureisland0000unse_i6p3",
+        "title": "treasure island",
+        "normalized_title": "treasure island",
+        "authors": [
+          "Robert Louis Stevenson"
+        ],
+        "publisher": "",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/treasureisland0000unse_i6p3",
+        "canonical_url": "https://www.gutenberg.org/ebooks/120",
+        "source_url": "https://archive.org/details/treasureisland0000unse_i6p3",
+        "issued": null,
+        "processed_key": "source:internet_archive:treasureisland0000unse_i6p3"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "120",
+        "title": "Treasure Island",
+        "normalized_title": "treasure island",
+        "authors": [
+          "Stevenson, Robert Louis, 1850-1894",
+          "Rhead, Louis, 1857-1926 [Illustrator]"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Sea stories",
+          "Pirates -- Fiction",
+          "Treasure troves -- Fiction",
+          "Treasure Island (Imaginary place) -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/120",
+        "canonical_url": "https://www.gutenberg.org/ebooks/120",
+        "source_url": "https://www.gutenberg.org/ebooks/120",
+        "issued": "2006-02-26",
+        "processed_key": "source:gutenberg:120"
+      }
+    ],
+    "1268": [
+      {
+        "source": "internet_archive",
+        "external_id": "voyageofbeagle0000char_r5r2",
+        "title": "The Voyage of the Beagle",
+        "normalized_title": "the voyage of the beagle",
+        "authors": [
+          "Charles Darwin"
+        ],
+        "publisher": "P. F. Collier & Son Corporation",
+        "published_date": "1937-01-01T00:00:00Z",
+        "published_year": 1937,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/voyageofbeagle0000char_r5r2",
+        "canonical_url": "https://www.gutenberg.org/ebooks/944",
+        "source_url": "https://archive.org/details/voyageofbeagle0000char_r5r2",
+        "issued": null,
+        "processed_key": "source:gutenberg:944"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "944",
+        "title": "The Voyage of the Beagle",
+        "normalized_title": "the voyage of the beagle",
+        "authors": [
+          "Darwin, Charles, 1809-1882"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Natural history",
+          "Beagle Expedition (1831-1836)",
+          "Geology",
+          "Voyages around the world -- History -- 19th century",
+          "South America -- Discovery and exploration"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/944",
+        "canonical_url": "https://www.gutenberg.org/ebooks/944",
+        "source_url": "https://www.gutenberg.org/ebooks/944",
+        "issued": "1997-06-01",
+        "processed_key": "source:gutenberg:944"
+      }
+    ],
+    "1269": [
+      {
+        "source": "internet_archive",
+        "external_id": "voyageout0000virg_c6m8",
+        "title": "The voyage out",
+        "normalized_title": "the voyage out",
+        "authors": [
+          "Virginia Woolf"
+        ],
+        "publisher": "",
+        "published_date": "1948-01-01T00:00:00Z",
+        "published_year": 1948,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/voyageout0000virg_c6m8",
+        "canonical_url": "https://www.gutenberg.org/ebooks/144",
+        "source_url": "https://archive.org/details/voyageout0000virg_c6m8",
+        "issued": null,
+        "processed_key": "source:gutenberg:144"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "144",
+        "title": "The Voyage Out",
+        "normalized_title": "the voyage out",
+        "authors": [
+          "Woolf, Virginia, 1882-1941"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Young women -- Fiction",
+          "Love stories",
+          "Bildungsromans",
+          "Ocean travel -- Fiction",
+          "Women travelers -- Fiction",
+          "British -- South America -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/144",
+        "canonical_url": "https://www.gutenberg.org/ebooks/144",
+        "source_url": "https://www.gutenberg.org/ebooks/144",
+        "issued": "2006-01-12",
+        "processed_key": "source:gutenberg:144"
+      }
+    ],
+    "1855": [
+      {
+        "source": "internet_archive",
+        "external_id": "mayorofcasterbri0000thom_r0t6",
+        "title": "the mayor of casterbridge",
+        "normalized_title": "the mayor of casterbridge",
+        "authors": [
+          "thomas hardy"
+        ],
+        "publisher": "the modern library",
+        "published_date": "1950-01-01T00:00:00Z",
+        "published_year": 1950,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/mayorofcasterbri0000thom_r0t6",
+        "canonical_url": "https://www.gutenberg.org/ebooks/143",
+        "source_url": "https://archive.org/details/mayorofcasterbri0000thom_r0t6",
+        "issued": null,
+        "processed_key": "source:gutenberg:143"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "143",
+        "title": "The Mayor of Casterbridge",
+        "normalized_title": "the mayor of casterbridge",
+        "authors": [
+          "Hardy, Thomas, 1840-1928"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Psychological fiction",
+          "Fathers and daughters -- Fiction",
+          "Men -- England -- Fiction",
+          "Wessex (England) -- Fiction",
+          "Runaway husbands -- Fiction",
+          "Atonement -- Fiction",
+          "Mayors -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/143",
+        "canonical_url": "https://www.gutenberg.org/ebooks/143",
+        "source_url": "https://www.gutenberg.org/ebooks/143",
+        "issued": "2006-03-11",
+        "processed_key": "source:gutenberg:143"
+      }
+    ],
+    "2555": [
+      {
+        "source": "google_books",
+        "external_id": "i5EEAQAAIAAJ",
+        "title": "The Warden",
+        "normalized_title": "the warden",
+        "authors": [
+          "Anthony Trollope"
+        ],
+        "publisher": "",
+        "published_date": "1941",
+        "published_year": 1941,
+        "description": "The quiet life of an English clergyman is disturbed by rumors about the source of his income.",
+        "page_count": 272,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Almshouses"
+        ],
+        "url": "http://books.google.co.uk/books?id=i5EEAQAAIAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "https://www.gutenberg.org/ebooks/619",
+        "source_url": "http://books.google.co.uk/books?id=i5EEAQAAIAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:i5EEAQAAIAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "619",
+        "title": "The Warden",
+        "normalized_title": "the warden",
+        "authors": [
+          "Trollope, Anthony, 1815-1882"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Satire",
+          "Domestic fiction",
+          "Clergy -- Fiction",
+          "Barsetshire (England : Imaginary place) -- Fiction",
+          "Almshouses -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/619",
+        "canonical_url": "https://www.gutenberg.org/ebooks/619",
+        "source_url": "https://www.gutenberg.org/ebooks/619",
+        "issued": "1996-08-01",
+        "processed_key": "source:google_books:i5EEAQAAIAAJ"
+      }
+    ],
+    "2987": [
+      {
+        "source": "google_books",
+        "external_id": "M-BlxQEACAAJ",
+        "title": "The Merchant of Venice",
+        "normalized_title": "the merchant of venice",
+        "authors": [
+          "William Shakespeare"
+        ],
+        "publisher": "",
+        "published_date": "2019-05-09",
+        "published_year": 2019,
+        "description": "The Merchant of Venice is a play by William Shakespeare, believed to have been written between 1596 and 1598. Although classified as a comedy in the First Folio, and while it shares certain aspects with Shakespeare's other romantic comedies, the play is perhaps more remembered for its dramatic scenes, and is best known for the character of Shylock. The title character is the merchant Antonio, not the Jewish moneylender Shylock, who is the play's most prominent and more famous villain. Though Shylock is a tormented character, he is also a tormentor, so whether he is to be viewed with disdain or sympathy is up to the audience (as influenced by the interpretation of the play's director and lead actors). As a result, The Merchant of Venice is often classified as one of Shakespeare's problem plays.",
+        "page_count": 178,
+        "language": "en",
+        "isbns": [
+          "9789389193435"
+        ],
+        "categories": [
+          "Drama"
+        ],
+        "url": "http://books.google.co.uk/books?id=M-BlxQEACAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "canonical_url": "http://books.google.co.uk/books?id=M-BlxQEACAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "http://books.google.co.uk/books?id=M-BlxQEACAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "issued": null,
+        "processed_key": "source:google_books:M-BlxQEACAAJ"
+      },
+      {
+        "source": "gutenberg",
+        "external_id": "1114",
+        "title": "The Merchant of Venice",
+        "normalized_title": "the merchant of venice",
+        "authors": [
+          "Shakespeare, William, 1564-1616"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Comedy plays",
+          "Jews -- Italy -- Drama",
+          "Moneylenders -- Drama",
+          "Venice (Italy) -- Drama"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/1114",
+        "canonical_url": "http://books.google.co.uk/books?id=M-BlxQEACAAJ&dq=subject:literature&hl=&as_pt=BOOKS&source=gbs_api",
+        "source_url": "https://www.gutenberg.org/ebooks/1114",
+        "issued": "1997-11-01",
+        "processed_key": "source:google_books:M-BlxQEACAAJ"
+      }
+    ]
+  },
+  "processed_split": {
+    "source:gutenberg:468": [
+      1219,
+      2409
+    ]
+  },
+  "manon": {
+    "1219": [
+      {
+        "source": "internet_archive",
+        "external_id": "manonlescaut0000unse_r5j5",
+        "title": "Manon Lescaut",
+        "normalized_title": "manon lescaut",
+        "authors": [
+          "Abbe Prevost"
+        ],
+        "publisher": "",
+        "published_date": "1959-01-01T00:00:00Z",
+        "published_year": 1959,
+        "description": "",
+        "page_count": null,
+        "language": "eng",
+        "isbns": [],
+        "categories": [],
+        "url": "https://archive.org/details/manonlescaut0000unse_r5j5",
+        "canonical_url": "https://archive.org/details/manonlescaut0000unse_r5j5",
+        "source_url": "https://archive.org/details/manonlescaut0000unse_r5j5",
+        "issued": null,
+        "processed_key": "source:gutenberg:468"
+      }
+    ],
+    "2409": [
+      {
+        "source": "gutenberg",
+        "external_id": "468",
+        "title": "Manon Lescaut",
+        "normalized_title": "manon lescaut",
+        "authors": [
+          "Prévost, abbé, 1697-1763"
+        ],
+        "publisher": "",
+        "published_date": "",
+        "published_year": null,
+        "description": "",
+        "page_count": null,
+        "language": "en",
+        "isbns": [],
+        "categories": [
+          "Adventure stories",
+          "Man-woman relationships -- Fiction",
+          "Lescaut, Manon, 1689-1721 -- Fiction"
+        ],
+        "url": "https://www.gutenberg.org/ebooks/468",
+        "canonical_url": "https://www.gutenberg.org/ebooks/468",
+        "source_url": "https://www.gutenberg.org/ebooks/468",
+        "issued": "1996-03-01",
+        "processed_key": "source:gutenberg:468"
+      }
+    ]
+  }
+}

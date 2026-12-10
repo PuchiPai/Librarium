@@ -1,0 +1,401 @@
+{
+  "moved_source_records": [
+    {
+      "source_record_id": 106,
+      "source": "google_books",
+      "external_id": "8c5gQgAACAAJ",
+      "old_book_id": 106,
+      "target_book_id": 3254,
+      "target_key": "source:google_books:8c5gQgAACAAJ"
+    },
+    {
+      "source_record_id": 518,
+      "source": "google_books",
+      "external_id": "RECcAQAACAAJ",
+      "old_book_id": 518,
+      "target_book_id": 3255,
+      "target_key": "source:google_books:RECcAQAACAAJ"
+    },
+    {
+      "source_record_id": 3010,
+      "source": "google_books",
+      "external_id": "i5EEAQAAIAAJ",
+      "old_book_id": 2555,
+      "target_book_id": 3256,
+      "target_key": "source:google_books:i5EEAQAAIAAJ"
+    },
+    {
+      "source_record_id": 2104,
+      "source": "gutenberg",
+      "external_id": "107",
+      "old_book_id": 2011,
+      "target_book_id": 3257,
+      "target_key": "source:gutenberg:107"
+    },
+    {
+      "source_record_id": 3041,
+      "source": "gutenberg",
+      "external_id": "1114",
+      "old_book_id": 2987,
+      "target_book_id": 3258,
+      "target_key": "source:gutenberg:1114"
+    },
+    {
+      "source_record_id": 2138,
+      "source": "gutenberg",
+      "external_id": "145",
+      "old_book_id": 92,
+      "target_book_id": 3259,
+      "target_key": "source:gutenberg:145"
+    },
+    {
+      "source_record_id": 2149,
+      "source": "gutenberg",
+      "external_id": "156",
+      "old_book_id": 2094,
+      "target_book_id": 3260,
+      "target_key": "source:gutenberg:156"
+    },
+    {
+      "source_record_id": 2016,
+      "source": "gutenberg",
+      "external_id": "16",
+      "old_book_id": 83,
+      "target_book_id": 3261,
+      "target_key": "source:gutenberg:16"
+    },
+    {
+      "source_record_id": 2167,
+      "source": "gutenberg",
+      "external_id": "174",
+      "old_book_id": 8,
+      "target_book_id": 3262,
+      "target_key": "source:gutenberg:174"
+    },
+    {
+      "source_record_id": 2176,
+      "source": "gutenberg",
+      "external_id": "201",
+      "old_book_id": 2077,
+      "target_book_id": 3263,
+      "target_key": "source:gutenberg:201"
+    },
+    {
+      "source_record_id": 2196,
+      "source": "gutenberg",
+      "external_id": "221",
+      "old_book_id": 2087,
+      "target_book_id": 3264,
+      "target_key": "source:gutenberg:221"
+    },
+    {
+      "source_record_id": 2205,
+      "source": "gutenberg",
+      "external_id": "230",
+      "old_book_id": 2178,
+      "target_book_id": 3265,
+      "target_key": "source:gutenberg:230"
+    },
+    {
+      "source_record_id": 2211,
+      "source": "gutenberg",
+      "external_id": "236",
+      "old_book_id": 54,
+      "target_book_id": 3266,
+      "target_key": "source:gutenberg:236"
+    },
+    {
+      "source_record_id": 2026,
+      "source": "gutenberg",
+      "external_id": "26",
+      "old_book_id": 2005,
+      "target_book_id": 3267,
+      "target_key": "source:gutenberg:26"
+    },
+    {
+      "source_record_id": 2262,
+      "source": "gutenberg",
+      "external_id": "289",
+      "old_book_id": 58,
+      "target_book_id": 3268,
+      "target_key": "source:gutenberg:289"
+    },
+    {
+      "source_record_id": 2318,
+      "source": "gutenberg",
+      "external_id": "345",
+      "old_book_id": 107,
+      "target_book_id": 3269,
+      "target_key": "source:gutenberg:345"
+    },
+    {
+      "source_record_id": 2393,
+      "source": "gutenberg",
+      "external_id": "420",
+      "old_book_id": 129,
+      "target_book_id": 3270,
+      "target_key": "source:gutenberg:420"
+    },
+    {
+      "source_record_id": 2043,
+      "source": "gutenberg",
+      "external_id": "43",
+      "old_book_id": 2026,
+      "target_book_id": 3271,
+      "target_key": "source:gutenberg:43"
+    },
+    {
+      "source_record_id": 2436,
+      "source": "gutenberg",
+      "external_id": "463",
+      "old_book_id": 2053,
+      "target_book_id": 3272,
+      "target_key": "source:gutenberg:463"
+    },
+    {
+      "source_record_id": 2494,
+      "source": "gutenberg",
+      "external_id": "521",
+      "old_book_id": 46,
+      "target_book_id": 3273,
+      "target_key": "source:gutenberg:521"
+    },
+    {
+      "source_record_id": 2499,
+      "source": "gutenberg",
+      "external_id": "526",
+      "old_book_id": 2169,
+      "target_book_id": 3274,
+      "target_key": "source:gutenberg:526"
+    },
+    {
+      "source_record_id": 2518,
+      "source": "gutenberg",
+      "external_id": "545",
+      "old_book_id": 2099,
+      "target_book_id": 3275,
+      "target_key": "source:gutenberg:545"
+    },
+    {
+      "source_record_id": 2572,
+      "source": "gutenberg",
+      "external_id": "600",
+      "old_book_id": 122,
+      "target_book_id": 3276,
+      "target_key": "source:gutenberg:600"
+    },
+    {
+      "source_record_id": 2696,
+      "source": "gutenberg",
+      "external_id": "730",
+      "old_book_id": 12,
+      "target_book_id": 3277,
+      "target_key": "source:gutenberg:730"
+    },
+    {
+      "source_record_id": 2732,
+      "source": "gutenberg",
+      "external_id": "768",
+      "old_book_id": 38,
+      "target_book_id": 3278,
+      "target_key": "source:gutenberg:768"
+    },
+    {
+      "source_record_id": 2749,
+      "source": "gutenberg",
+      "external_id": "785",
+      "old_book_id": 81,
+      "target_book_id": 3279,
+      "target_key": "source:gutenberg:785"
+    },
+    {
+      "source_record_id": 2791,
+      "source": "gutenberg",
+      "external_id": "827",
+      "old_book_id": 2750,
+      "target_book_id": 3280,
+      "target_key": "source:gutenberg:827"
+    },
+    {
+      "source_record_id": 2798,
+      "source": "gutenberg",
+      "external_id": "834",
+      "old_book_id": 65,
+      "target_book_id": 3281,
+      "target_key": "source:gutenberg:834"
+    },
+    {
+      "source_record_id": 2837,
+      "source": "gutenberg",
+      "external_id": "873",
+      "old_book_id": 97,
+      "target_book_id": 3282,
+      "target_key": "source:gutenberg:873"
+    },
+    {
+      "source_record_id": 2854,
+      "source": "gutenberg",
+      "external_id": "890",
+      "old_book_id": 2660,
+      "target_book_id": 3283,
+      "target_key": "source:gutenberg:890"
+    },
+    {
+      "source_record_id": 2855,
+      "source": "gutenberg",
+      "external_id": "891",
+      "old_book_id": 2661,
+      "target_book_id": 3284,
+      "target_key": "source:gutenberg:891"
+    },
+    {
+      "source_record_id": 2856,
+      "source": "gutenberg",
+      "external_id": "892",
+      "old_book_id": 2662,
+      "target_book_id": 3285,
+      "target_key": "source:gutenberg:892"
+    },
+    {
+      "source_record_id": 2857,
+      "source": "gutenberg",
+      "external_id": "893",
+      "old_book_id": 2663,
+      "target_book_id": 3286,
+      "target_key": "source:gutenberg:893"
+    },
+    {
+      "source_record_id": 2858,
+      "source": "gutenberg",
+      "external_id": "894",
+      "old_book_id": 2664,
+      "target_book_id": 3287,
+      "target_key": "source:gutenberg:894"
+    },
+    {
+      "source_record_id": 2859,
+      "source": "gutenberg",
+      "external_id": "895",
+      "old_book_id": 2665,
+      "target_book_id": 3288,
+      "target_key": "source:gutenberg:895"
+    },
+    {
+      "source_record_id": 2874,
+      "source": "gutenberg",
+      "external_id": "910",
+      "old_book_id": 21,
+      "target_book_id": 3289,
+      "target_key": "source:gutenberg:910"
+    },
+    {
+      "source_record_id": 1704,
+      "source": "internet_archive",
+      "external_id": "bwb_C0-CEK-538",
+      "old_book_id": 1307,
+      "target_book_id": 3290,
+      "target_key": "source:internet_archive:bwb_C0-CEK-538"
+    },
+    {
+      "source_record_id": 1962,
+      "source": "internet_archive",
+      "external_id": "bwb_S0-CRX-993",
+      "old_book_id": 1307,
+      "target_book_id": 3291,
+      "target_key": "source:internet_archive:bwb_S0-CRX-993"
+    },
+    {
+      "source_record_id": 1635,
+      "source": "internet_archive",
+      "external_id": "bwb_S0-DQQ-683",
+      "old_book_id": 1307,
+      "target_book_id": 3292,
+      "target_key": "source:internet_archive:bwb_S0-DQQ-683"
+    },
+    {
+      "source_record_id": 1381,
+      "source": "internet_archive",
+      "external_id": "bwb_T4-ALC-718",
+      "old_book_id": 1158,
+      "target_book_id": 3293,
+      "target_key": "source:internet_archive:bwb_T4-ALC-718"
+    },
+    {
+      "source_record_id": 1867,
+      "source": "internet_archive",
+      "external_id": "mayorofcasterbri0000thom_r0t6",
+      "old_book_id": 1855,
+      "target_book_id": 3294,
+      "target_key": "source:internet_archive:mayorofcasterbri0000thom_r0t6"
+    },
+    {
+      "source_record_id": 1105,
+      "source": "internet_archive",
+      "external_id": "thissideofparadi0000fsco_y9x4",
+      "old_book_id": 1101,
+      "target_book_id": 3295,
+      "target_key": "source:internet_archive:thissideofparadi0000fsco_y9x4"
+    },
+    {
+      "source_record_id": 1124,
+      "source": "internet_archive",
+      "external_id": "treasureisland0000unse_i6p3",
+      "old_book_id": 1120,
+      "target_book_id": 3296,
+      "target_key": "source:internet_archive:treasureisland0000unse_i6p3"
+    },
+    {
+      "source_record_id": 1313,
+      "source": "internet_archive",
+      "external_id": "unknown0000vari_g8x9",
+      "old_book_id": 1307,
+      "target_book_id": 3297,
+      "target_key": "source:internet_archive:unknown0000vari_g8x9"
+    },
+    {
+      "source_record_id": 1312,
+      "source": "internet_archive",
+      "external_id": "unknown0000vari_u4j7",
+      "old_book_id": 1307,
+      "target_book_id": 3298,
+      "target_key": "source:internet_archive:unknown0000vari_u4j7"
+    },
+    {
+      "source_record_id": 1272,
+      "source": "internet_archive",
+      "external_id": "voyageofbeagle0000char_r5r2",
+      "old_book_id": 1268,
+      "target_book_id": 3299,
+      "target_key": "source:internet_archive:voyageofbeagle0000char_r5r2"
+    },
+    {
+      "source_record_id": 1273,
+      "source": "internet_archive",
+      "external_id": "voyageout0000virg_c6m8",
+      "old_book_id": 1269,
+      "target_book_id": 3300,
+      "target_key": "source:internet_archive:voyageout0000virg_c6m8"
+    }
+  ],
+  "updated_fields": {
+    "isbns": 695,
+    "image_url": 1111,
+    "categories": 39,
+    "publisher": 14,
+    "description": 14,
+    "normalized_title": 2,
+    "author_links_added": 2,
+    "published_date": 8,
+    "published_year": 8,
+    "page_count": 9,
+    "catalog_issue": 6,
+    "language": 1
+  },
+  "imported": {
+    "existing_records": 3300,
+    "new_records": 23,
+    "new_books": 10
+  },
+  "books": 3310,
+  "backup_sha256": "45d116d0e20070b41e38663aea822fb110f6016772466778ca21e5ff64923a67"
+}

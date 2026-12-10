@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, crumbs %}
+{% block title %}О проекте — Librarium{% endblock %}
+{% block content %}
+<div class="shell page-shell about-page">
+{{ crumbs([('О проекте',none)]) }}
+<section class="page-heading"><p class="eyebrow"><span></span> Учебный проект по базам данных</p><h1>О проекте</h1><p>Librarium объединяет сведения о книгах из трёх международных каталогов. Здесь можно найти издание и сравнить, как оно представлено в разных источниках.</p></section>
+<div class="about-grid"><section class="panel"><h2>Задача проекта</h2><p>Показать полный путь данных от сбора и очистки до реляционной модели и пользовательского поиска. В каталоге сохраняются оригинальные названия и библиографические сведения.</p></section>
+<section class="panel"><h2>Как объединяются записи</h2><p>Единица учёта — конкретное книжное издание. Подтверждённый общий ISBN и совместимые библиографические сведения позволяют связать карточки. Совпадение названия и автора служит поводом для сверки. Переводы и разные издания могут оставаться отдельными.</p></section></div>
+<section class="home-section"><div class="section-heading"><h2>Откуда берутся данные</h2></div><div class="source-grid">
+{% for code, info in source_info.items() %}<article class="source-tile"><span class="source-mark source-{{ code }}">{{ icon('layer') }}</span><h3>{{ info[0] }}</h3><p>{{ info[1] }}</p><a class="inline-link" href="{{ info[2] }}" target="_blank" rel="noopener noreferrer">Официальный ресурс {{ icon('external') }}</a></article>{% endfor %}
+</div></section>
+<section class="panel schema-panel"><div class="section-heading"><h2>Как устроена база данных</h2><a class="inline-link" href="/about/schema.svg" target="_blank" rel="noopener noreferrer">Открыть диаграмму {{ icon('external') }}</a></div>
+<a class="schema-preview" href="/about/schema.svg" target="_blank" rel="noopener noreferrer"><img src="/about/schema.svg" alt="ER-диаграмма пяти таблиц и их связей" loading="lazy" width="1390" height="750"></a>
+<dl class="schema-list">{% for name, description in [('books','Канонические издания и их библиография.'),('authors','Имена авторов.'),('book_authors','Связи изданий с авторами и порядок авторов.'),('sources','Справочник каталогов-источников.'),('source_records','Карточки источников, привязанные к изданию, с URL, ценой и исходным JSON.')] %}<div><dt><code>{{ name }}</code></dt><dd>{{ description }}</dd></div>{% endfor %}</dl>
+</section>
+<div class="about-grid"><section class="panel"><h2>Ограничения данных</h2><p>Доступность обложек, цен, дат и ISBN зависит от каталога. В использованных машиночитаемых данных Project Gutenberg описания отсутствовали. Дата выпуска электронной версии не используется как год печатного издания.</p></section><section class="panel"><h2>Технологии</h2><p>FastAPI и Jinja2 формируют страницы, PostgreSQL хранит данные, SQLAlchemy и psycopg выполняют запросы. Интерфейс работает на HTML, CSS и JavaScript. Избранное хранится в браузере.</p></section></div>
+</div>
+{% endblock %}

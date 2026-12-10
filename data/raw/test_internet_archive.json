@@ -1,0 +1,92 @@
+{
+  "responseHeader": {
+    "status": 0,
+    "QTime": 912,
+    "params": {
+      "query": "mediatype:texts AND collection:internetarchivebooks",
+      "qin": "mediatype:texts AND collection:internetarchivebooks",
+      "fields": "identifier,title,creator,date,description,subject,language,isbn",
+      "wt": "json",
+      "rows": 10,
+      "start": 0
+    }
+  },
+  "response": {
+    "numFound": 5762216,
+    "start": 0,
+    "docs": [
+      {
+        "creator": "Michel Bentegeat",
+        "date": "1968-01-01T00:00:00Z",
+        "identifier": "vingtmilleliesue0000mich",
+        "title": "vingt mille liesues ous les mers"
+      },
+      {
+        "creator": "diana j. wade",
+        "date": "1988-01-01T00:00:00Z",
+        "identifier": "waryearsinbloomf0000dian",
+        "language": "eng",
+        "title": "the war years in bloomfield 1941-1945"
+      },
+      {
+        "date": "2011-01-01T00:00:00Z",
+        "identifier": "zheyangxueriyuzu0000unse",
+        "isbn": [
+          "9787546354934",
+          "7546354935"
+        ],
+        "language": [
+          "chi",
+          "jpn"
+        ],
+        "title": "Zhe yang xue ri yu zui you xiao"
+      },
+      {
+        "creator": "F.M.Savage",
+        "date": "1965-01-01T00:00:00Z",
+        "identifier": "watchashore0000fmsa",
+        "title": "Watch Ashore"
+      },
+      {
+        "creator": "Roger Lemelin",
+        "date": "1948-01-01T00:00:00Z",
+        "identifier": "townbelow0000roge_a0x0",
+        "title": "The town below"
+      },
+      {
+        "creator": "Henry Field",
+        "date": "1953-01-01T00:00:00Z",
+        "identifier": "trackofman0000henr_z7b0",
+        "language": "eng",
+        "title": "The Track Of Man"
+      },
+      {
+        "creator": "abel plenn",
+        "date": "1949-01-01T00:00:00Z",
+        "identifier": "uponthiscontent0000abel",
+        "language": "eng",
+        "title": "upon this content"
+      },
+      {
+        "creator": "Henry James",
+        "date": "1936-01-01T00:00:00Z",
+        "identifier": "tragicmuse0002henr_f8s3",
+        "language": "eng",
+        "title": "The Tragic Muse"
+      },
+      {
+        "creator": "Rabbi Hersch Kohn",
+        "date": "1933-01-01T00:00:00Z",
+        "identifier": "treasuresofideas0000unse_z5b7",
+        "language": "eng",
+        "title": "Treasures of Ideas and Thoughts"
+      },
+      {
+        "creator": "L.R. Cleveland",
+        "date": "1949-01-01T00:00:00Z",
+        "identifier": "transactionsofam0039lrcl",
+        "title": "Transactions of the American Philosophical Society"
+      }
+    ]
+  }
+}

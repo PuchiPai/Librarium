@@ -1,0 +1,9 @@
+{
+  "source": "Internet Archive",
+  "file": "data\\raw\\internet_archive.jsonl",
+  "unique_records": 1110,
+  "total_items_reported": 5762216,
+  "target_records": 1110,
+  "target_reached": true,
+  "query": "mediatype:texts AND collection:internetarchivebooks"
+}

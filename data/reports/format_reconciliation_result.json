@@ -1,0 +1,20 @@
+{
+  "moved_source_records": [
+    {
+      "source_record_id": 3312,
+      "source": "google_books",
+      "external_id": "CPdxkgEACAAJ",
+      "old_book_id": 1255,
+      "target_book_id": 3311,
+      "target_key": "source:google_books:CPdxkgEACAAJ"
+    }
+  ],
+  "updated_fields": {
+    "image_url": 1
+  },
+  "imported": {
+    "existing_records": 3323
+  },
+  "books": 3311,
+  "backup_sha256": "65ef9f75ef8fa4df9f8f7ee55fbb061bd838c198da02669b2bde6539835de5c0"
+}

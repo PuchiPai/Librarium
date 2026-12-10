@@ -1,0 +1,873 @@
+[
+  {
+    "source": "internet_archive",
+    "external_id": "isbn_1928097007803",
+    "evidence_url": "https://archive.org/metadata/isbn_1928097007803",
+    "metadata": {
+      "title": "Unknown",
+      "creator": "various",
+      "description": null,
+      "publisher": null,
+      "date": "1994",
+      "language": null,
+      "isbn": "1928097007803",
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:isbn_1928097007803:epub:17d5ccec-6889-4123-baca-e38d066ab0f4",
+        "urn:lcp:isbn_1928097007803:lcpdf:55ecbf26-37dc-4d85-bcbf-60e838bbcbc6"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "isbn_1928097007803.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "isbn_1928097007803_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "isbn_1928097007803_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "isbn_1928097007803_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "isbn_1928097007803_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "unknown0000vari_v2q1",
+    "evidence_url": "https://archive.org/metadata/unknown0000vari_v2q1",
+    "metadata": {
+      "title": "Unknown",
+      "creator": "Various",
+      "description": null,
+      "publisher": null,
+      "date": "1956",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:unknown0000vari_v2q1:epub:2ab870f2-0f66-4f17-b0c0-c9f6de940129",
+        "urn:lcp:unknown0000vari_v2q1:lcpdf:716ff4a7-77e0-4578-ba2d-dd33ffa060ba"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_v2q1.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_v2q1_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_v2q1_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_v2q1_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_v2q1_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "unknown0000vari_u4j7",
+    "evidence_url": "https://archive.org/metadata/unknown0000vari_u4j7",
+    "metadata": {
+      "title": "unknown",
+      "creator": "various",
+      "description": null,
+      "publisher": null,
+      "date": "1946",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:unknown0000vari_u4j7:epub:a1804c2c-e07b-4c78-9136-1d691df23642",
+        "urn:lcp:unknown0000vari_u4j7:lcpdf:823fcce0-0c77-40e5-9a14-9de521d173e4"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_u4j7.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_u4j7_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_u4j7_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_u4j7_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_u4j7_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "unknown0000vari_g8x9",
+    "evidence_url": "https://archive.org/metadata/unknown0000vari_g8x9",
+    "metadata": {
+      "title": "UNKNOWN",
+      "creator": "Various",
+      "description": null,
+      "publisher": null,
+      "date": "1948",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": "-some page skewed in physical copy.\n-cut off texts on some pages due to tight binding/margin.",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:unknown0000vari_g8x9:epub:9427ef26-9c1a-4c8a-9b95-520d036d6b42",
+        "urn:lcp:unknown0000vari_g8x9:lcpdf:53f02735-b6a6-4744-97ef-3e9823ae076d"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_g8x9.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_g8x9_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "unknown0000vari_g8x9_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_g8x9_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "unknown0000vari_g8x9_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "isbn_9785389066083",
+    "evidence_url": "https://archive.org/metadata/isbn_9785389066083",
+    "metadata": {
+      "title": "Unknown",
+      "creator": null,
+      "description": null,
+      "publisher": null,
+      "date": "2009",
+      "language": "eng",
+      "isbn": "9785389066083",
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": "Obscured text on back cover due to sticker attached.",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:isbn_9785389066083:epub:7ab8339d-1d18-430b-952f-f984264173e9",
+        "urn:acs6:isbn_9785389066083:pdf:c1823ac8-e9a0-4412-a603-64645d3b7609",
+        "urn:lcp:isbn_9785389066083:lcpdf:6730bca8-4999-492f-b40d-f3b7dd9cfe30"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "isbn_9785389066083.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "isbn_9785389066083_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "isbn_9785389066083_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "isbn_9785389066083_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "isbn_9785389066083_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_S0-AJN-854",
+    "evidence_url": "https://archive.org/metadata/bwb_S0-AJN-854",
+    "metadata": {
+      "title": "Unknown",
+      "creator": "Herbert Marcuse",
+      "description": null,
+      "publisher": null,
+      "date": "1978",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_S0-AJN-854:epub:0f09b3f4-d4f2-456e-9472-db0234cecef7",
+        "urn:lcp:bwb_S0-AJN-854:lcpdf:2143ba7c-9de5-4b30-b6ee-d89798ac3837"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-AJN-854.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-AJN-854_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-AJN-854_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-AJN-854_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-AJN-854_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_S0-DQQ-683",
+    "evidence_url": "https://archive.org/metadata/bwb_S0-DQQ-683",
+    "metadata": {
+      "title": "unknown",
+      "creator": "various",
+      "description": null,
+      "publisher": null,
+      "date": "1955",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_S0-DQQ-683:epub:fdb22faf-48ff-47c3-aeda-039d36f4d1ef",
+        "urn:lcp:bwb_S0-DQQ-683:lcpdf:0811fefa-ecc6-48cc-be45-83ae22279c87"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-DQQ-683.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-DQQ-683_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-DQQ-683_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-DQQ-683_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-DQQ-683_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_C0-CEK-538",
+    "evidence_url": "https://archive.org/metadata/bwb_C0-CEK-538",
+    "metadata": {
+      "title": "Unknown",
+      "creator": "Various",
+      "description": null,
+      "publisher": null,
+      "date": "1972",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_C0-CEK-538:epub:7f340245-ddf7-48c0-aa81-17b3acfcd667",
+        "urn:lcp:bwb_C0-CEK-538:lcpdf:5dce9287-d8fe-47ed-84be-f63574cc8243"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_C0-CEK-538.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_C0-CEK-538_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_C0-CEK-538_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_C0-CEK-538_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_C0-CEK-538_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_S0-CKK-609",
+    "evidence_url": "https://archive.org/metadata/bwb_S0-CKK-609",
+    "metadata": {
+      "title": "Unknown ",
+      "creator": "Paul tillich ",
+      "description": null,
+      "publisher": null,
+      "date": "1959",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": "9",
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_S0-CKK-609:epub:add7cdd1-a84c-42be-9c2b-0233ed75a269",
+        "urn:lcp:bwb_S0-CKK-609:lcpdf:4fe18d36-e9d2-4073-97be-aa28ffa24825"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CKK-609.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-CKK-609_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-CKK-609_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CKK-609_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CKK-609_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_S0-CRX-993",
+    "evidence_url": "https://archive.org/metadata/bwb_S0-CRX-993",
+    "metadata": {
+      "title": "unknown",
+      "creator": "various",
+      "description": null,
+      "publisher": null,
+      "date": "1978",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": "cut off text",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_S0-CRX-993:epub:807c4588-342a-4038-b4ff-6bdbded3a549",
+        "urn:lcp:bwb_S0-CRX-993:lcpdf:80ef5c90-96fb-4b22-b9bb-d4688ef43ea2"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CRX-993.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-CRX-993_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_S0-CRX-993_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CRX-993_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_S0-CRX-993_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "thissideofparadi0000fsco_i2p2",
+    "evidence_url": "https://archive.org/metadata/thissideofparadi0000fsco_i2p2",
+    "metadata": {
+      "title": "This Side Of Paradise",
+      "creator": "F. Scott Fitzgerald",
+      "description": null,
+      "publisher": null,
+      "date": "1948",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:thissideofparadi0000fsco_i2p2:epub:b80a269c-078f-4c91-9d08-30c22cea73c9",
+        "urn:lcp:thissideofparadi0000fsco_i2p2:lcpdf:0fbac118-7e60-46c4-8283-835c8928beb9"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_i2p2.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "thissideofparadi0000fsco_i2p2_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "thissideofparadi0000fsco_i2p2_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_i2p2_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_i2p2_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "thissideofparadi0000fsco_y9x4",
+    "evidence_url": "https://archive.org/metadata/thissideofparadi0000fsco_y9x4",
+    "metadata": {
+      "title": "this side of paradise",
+      "creator": "f. scott fitzgerald",
+      "description": null,
+      "publisher": "charles scribner's sons",
+      "date": "1948",
+      "language": null,
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": null,
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:thissideofparadi0000fsco_y9x4:epub:99d54880-34f4-45ed-bb2d-ea1ee9659fd2",
+        "urn:lcp:thissideofparadi0000fsco_y9x4:lcpdf:821b1346-94ac-4cfc-985e-337461432a81"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_y9x4.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "thissideofparadi0000fsco_y9x4_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "thissideofparadi0000fsco_y9x4_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_y9x4_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "thissideofparadi0000fsco_y9x4_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "bwb_T4-ALC-718",
+    "evidence_url": "https://archive.org/metadata/bwb_T4-ALC-718",
+    "metadata": {
+      "title": "The Moneyman",
+      "creator": "Thomas B.Costain",
+      "description": null,
+      "publisher": "Garden City ",
+      "date": "1947",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": "OL63456478M",
+      "printdisabled": null,
+      "notes": "Tight Margin",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:bwb_T4-ALC-718:epub:7bd7ea66-0846-40bb-a42d-649cdaf0a7e9",
+        "urn:lcp:bwb_T4-ALC-718:lcpdf:89c8f9c9-ee98-483b-81c9-95e5559f9b03"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "bwb_T4-ALC-718.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "bwb_T4-ALC-718_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "bwb_T4-ALC-718_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_T4-ALC-718_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "bwb_T4-ALC-718_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "moneyman0000thom_o7l7",
+    "evidence_url": "https://archive.org/metadata/moneyman0000thom_o7l7",
+    "metadata": {
+      "title": "The Moneyman",
+      "creator": "Thomas B. Costain",
+      "description": null,
+      "publisher": "Doubleday & Company, Inc",
+      "date": "1947",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": "inherent cut-off text due to tight binding.",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:moneyman0000thom_o7l7:epub:e5bfc26f-7175-4cdb-b499-7d0769c8b032",
+        "urn:lcp:moneyman0000thom_o7l7:lcpdf:dc426987-d273-41d3-915b-5eeb175bd79d"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "moneyman0000thom_o7l7.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "moneyman0000thom_o7l7_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "moneyman0000thom_o7l7_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "moneyman0000thom_o7l7_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "moneyman0000thom_o7l7_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  },
+  {
+    "source": "internet_archive",
+    "external_id": "manonlescaut0000unse_r5j5",
+    "evidence_url": "https://archive.org/metadata/manonlescaut0000unse_r5j5",
+    "metadata": {
+      "title": "Manon Lescaut",
+      "creator": "Abbe Prevost",
+      "description": null,
+      "publisher": null,
+      "date": "1959",
+      "language": "eng",
+      "isbn": null,
+      "edition": null,
+      "volume": null,
+      "oclc-id": null,
+      "lccn": null,
+      "openlibrary_edition": null,
+      "printdisabled": null,
+      "notes": "Most of the text contains cut-off due to tight binding.",
+      "subject": null,
+      "external-identifier": [
+        "urn:lcp:manonlescaut0000unse_r5j5:epub:b3cba050-bc75-4eb0-a17a-f6123f10a4fc",
+        "urn:lcp:manonlescaut0000unse_r5j5:lcpdf:de4b2d0e-9b01-45b3-93c6-4c567adba31e"
+      ]
+    },
+    "files": [
+      {
+        "name": "__ia_thumb.jpg",
+        "format": "Item Tile",
+        "private": null
+      },
+      {
+        "name": "manonlescaut0000unse_r5j5.pdf",
+        "format": "Text PDF",
+        "private": "true"
+      },
+      {
+        "name": "manonlescaut0000unse_r5j5_djvu.txt",
+        "format": "DjVuTXT",
+        "private": "true"
+      },
+      {
+        "name": "manonlescaut0000unse_r5j5_files.xml",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "manonlescaut0000unse_r5j5_meta.sqlite",
+        "format": "Metadata",
+        "private": null
+      },
+      {
+        "name": "manonlescaut0000unse_r5j5_meta.xml",
+        "format": "Metadata",
+        "private": null
+      }
+    ]
+  }
+]

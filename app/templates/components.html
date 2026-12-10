@@ -1,0 +1,32 @@
+{% macro icon(name) -%}<svg class="icon" aria-hidden="true"><use href="/static/icons.svg#{{ name }}"></use></svg>{%- endmacro %}
+{% macro crumbs(items) %}
+<nav class="crumbs" aria-label="Хлебные крошки"><a href="/">Главная</a>
+{% for title, href in items %}{{ icon('chevron') }}{% if href %}<a href="{{ href }}">{{ title }}</a>{% else %}<span aria-current="page">{{ title }}</span>{% endif %}{% endfor %}</nav>
+{% endmacro %}
+{% macro cover(book, lazy=true) %}
+<div class="cover tone-{{ book.id % 5 }}">
+<div class="cover-fallback">{{ icon('book') }}<span class="cover-title">{{ book.title }}</span>{% if book.authors %}<span class="cover-author">{{ book.authors|first }}</span>{% endif %}</div>
+{% set image = book.image_url|safe_url(true) %}{% if image %}<img src="{{ image }}" alt="Обложка «{{ book.title }}»" {% if lazy %}loading="lazy"{% endif %} decoding="async" referrerpolicy="no-referrer" data-cover>{% endif %}
+</div>
+{% endmacro %}
+{% macro favorite(book, labeled=false) %}
+<button type="button" class="favorite-toggle{% if labeled %} button secondary labeled{% endif %}" data-favorite="{{ book.id }}" data-book-title="{{ book.title }}" aria-pressed="false" aria-label="В избранное — {{ book.title }}">
+{{ icon('heart') }}{% if labeled %}<span data-favorite-label>В избранное</span>{% endif %}</button>
+{% endmacro %}
+{% macro price(book) %}
+{% if book.min_price is not none and book.price_currency %}<span class="price">{{ book.min_price|money(book.price_currency) }}</span>
+{% elif book.prices_by_currency %}<span class="price">{% for currency, amount in book.prices_by_currency|dictsort %}{% if not loop.first %} · {% endif %}{{ amount|money(currency) }}{% endfor %}</span>
+{% else %}<span class="muted">Цена не указана</span>{% endif %}
+{% endmacro %}
+{% macro card(book) %}
+<article class="book-card"><div class="book-visual"><a class="cover-link" href="/books/{{ book.id }}" aria-label="{{ book.title }}">{{ cover(book) }}</a>{{ favorite(book) }}</div>
+<div class="book-copy">
+<h3><a href="/books/{{ book.id }}" title="{{ book.title }}">{{ book.title }}</a></h3>
+<p class="book-byline" title="{{ book.authors|join(', ') }}">{{ book.authors|join(', ') if book.authors else 'Автор не указан' }}</p>
+<p class="book-source">{% if book.source_names|length > 1 %}{{ book.source_names|length }} источника{% elif book.source_names %}{{ book.source_names|first }}{% endif %}{% if book.published_year %} <span>· {{ book.published_year }}</span>{% endif %}</p>
+<p class="book-price">{{ price(book) }}</p>
+</div></article>
+{% endmacro %}
+{% macro empty(heading, message, href='/catalog', label='Перейти в каталог', glyph='book') %}
+<div class="empty-state"><span class="empty-icon">{{ icon(glyph) }}</span><h2>{{ heading }}</h2><p>{{ message }}</p><a class="button secondary" href="{{ href }}">{{ label }} {{ icon('arrow') }}</a></div>
+{% endmacro %}

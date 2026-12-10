@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, crumbs, card, empty %}
+{% block title %}Каталог книг — Librarium{% endblock %}
+{% block content %}
+<div class="shell page-shell">
+{{ crumbs([('Каталог', none)]) }}
+<section class="page-heading"><h1>Каталог книг</h1><p>Найдите издание по названию, автору, описанию или ISBN.</p></section>
+<form id="catalog-form" action="/catalog" class="catalog-form" data-catalog-form>
+  <div class="catalog-search"><label for="catalog-query" class="sr-only">Поиск по каталогу</label>{{ icon('search') }}
+    <input id="catalog-query" name="q" value="{{ filters.q or '' }}" placeholder="Название книги, автор или ISBN" maxlength="200">
+    <button class="button primary" type="submit">Найти {{ icon('arrow') }}</button>
+  </div>
+  <div class="catalog-layout">
+    <aside class="filter-panel">
+      <details class="filter-details" data-filter-panel open>
+        <summary>{{ icon('filter') }} Фильтры</summary>
+        <div class="filter-fields">
+          <label for="source">Источник</label>
+          <select id="source" name="source"><option value="">Все источники</option>{% for source in options.sources %}<option value="{{ source.code }}" {% if filters.source == source.code %}selected{% endif %}>{{ source.name }}</option>{% endfor %}</select>
+          <label for="language">Язык</label>
+          <select id="language" name="language"><option value="">Любой язык</option>{% for code in options.languages %}<option value="{{ code }}" {% if filters.language == code %}selected{% endif %}>{{ languages.get(code, code|upper) }}</option>{% endfor %}</select>
+          <label for="year">Год издания</label>
+          <select id="year" name="year"><option value="">Любой год</option>{% for year in options.years %}<option value="{{ year }}" {% if filters.year == year %}selected{% endif %}>{{ year }}</option>{% endfor %}</select>
+          <label for="currency">Валюта цены</label>
+          <select id="currency" name="currency"><option value="">Все валюты</option>{% for currency in options.currencies %}<option value="{{ currency }}" {% if (filters.currency or '')|upper == currency %}selected{% endif %}>{{ currency }}</option>{% endfor %}</select>
+          <button type="submit" class="button secondary">Применить фильтры</button>
+          <a class="reset-link" href="/catalog">Сбросить фильтры</a>
+        </div>
+      </details>
+    </aside>
+    <div class="catalog-results">
+      <div class="results-toolbar">
+        <p><strong>{{ result.total|number }}</strong> · Найдено изданий</p>
+        <div class="sort-controls">
+          <label class="sr-only" for="sort">Поле сортировки</label>
+          <select id="sort" name="sort" data-auto-sort>{% for value, label in [('title','По названию'),('year','По году'),('price','По цене')] %}<option value="{{ value }}" {% if filters.sort == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>
+          <label class="sr-only" for="order">Направление сортировки</label>
+          <select id="order" name="order" data-auto-sort><option value="asc" {% if filters.order == 'asc' %}selected{% endif %}>По возрастанию</option><option value="desc" {% if filters.order == 'desc' %}selected{% endif %}>По убыванию</option></select>
+        </div>
+      </div>
+      {% if filters.q or filters.source or filters.language or filters.year or filters.currency %}
+      <div class="active-filters" aria-label="Активные фильтры">
+        {% for key, value in [('q',filters.q),('source',source_info[filters.source][0] if filters.source in source_info else filters.source),('language',languages.get(filters.language,filters.language)),('year',filters.year),('currency',filters.currency)] %}
+        {% if value %}<a href="{{ catalog_url(filters, drop=key) }}" aria-label="Убрать фильтр {{ value }}">{{ value }} {{ icon('close') }}</a>{% endif %}{% endfor %}
+      </div>{% endif %}
+      {% if result['items'] %}<div class="book-grid catalog-grid">{% for book in result['items'] %}{{ card(book) }}{% endfor %}</div>
+      {% else %}{{ empty('Издания не найдены', 'Попробуйте сократить запрос или изменить фильтры.', '/catalog', 'Сбросить фильтры', 'search') }}{% endif %}
+      {% if result.total_pages > 1 %}
+      <nav class="pagination" aria-label="Страницы каталога">
+        {% if result.page > 1 %}<a href="{{ catalog_url(filters, result.page - 1) }}">Назад</a>{% endif %}
+        {% if pages.start > 1 %}<a href="{{ catalog_url(filters, 1) }}">1</a>{% if pages.start > 2 %}<span>…</span>{% endif %}{% endif %}
+        {% for page in pages %}<a href="{{ catalog_url(filters, page) }}" {% if page == result.page %}aria-current="page"{% endif %} aria-label="Страница {{ page }}">{{ page }}</a>{% endfor %}
+        {% if pages.stop <= result.total_pages %}{% if pages.stop < result.total_pages %}<span>…</span>{% endif %}<a href="{{ catalog_url(filters, result.total_pages) }}">{{ result.total_pages }}</a>{% endif %}
+        {% if result.page < result.total_pages %}<a href="{{ catalog_url(filters, result.page + 1) }}">Далее</a>{% endif %}
+      </nav>{% endif %}
+    </div>
+  </div>
+</form>
+</div>
+{% endblock %}

@@ -1,0 +1,2349 @@
+[
+  {
+    "source": "gutenberg",
+    "external_id": "11",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/11/pg11.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-27"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Alice's Adventures in Wonderland"
+      ],
+      "alternative": [
+        "Alice in Wonderland"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fantasy fiction",
+        "Children's stories",
+        "Imaginary places -- Juvenile fiction",
+        "Alice (Fictitious character from Carroll) -- Juvenile fiction",
+        "PR",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/11/pg11.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/11/pg11.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "16",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/16/pg16.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-25"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Peter Pan : $b [Peter and Wendy]"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Peter_Pan_(play_and_novel)",
+        "See #22984 for an human-read audio version; see #26654 for an illustrated version."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fantasy literature",
+        "Peter Pan (Fictitious character) -- Fiction",
+        "Never-Never Land (Imaginary place) -- Fiction",
+        "Pirates -- Fiction",
+        "Fairies -- Fiction",
+        "PR",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/16/pg16.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/16/pg16.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "20",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/20/pg20.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1991-10-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Paradise Lost"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Paradise_Lost",
+        "See also #26, which is from a substantially different print edition. #20 has 10 books, while #26 has 12 books."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fall of man -- Poetry",
+        "Adam (Biblical figure) -- Poetry",
+        "Eve (Biblical figure) -- Poetry",
+        "Bible. Genesis -- History of Biblical events -- Poetry",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/20/pg20.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/20/pg20.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "26",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/26/pg26.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1992-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Paradise Lost"
+      ],
+      "description": [
+        "See also #20, which is from a substantially different print edition. #20 has 10 books, while #26 has 12 books.",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Paradise_Lost"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fall of man -- Poetry",
+        "Adam (Biblical figure) -- Poetry",
+        "Eve (Biblical figure) -- Poetry",
+        "Bible. Genesis -- History of Biblical events -- Poetry",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/26/pg26.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/26/pg26.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "27",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/27/pg27.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1992-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Far from the Madding Crowd"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Didactic fiction",
+        "Love stories",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "Pastoral fiction",
+        "Farm life -- Fiction",
+        "Women farmers -- Fiction",
+        "Wessex (England) -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/27/pg27.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/27/pg27.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "42",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/42/pg42.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1992-10-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The strange case of Dr. Jekyll and Mr. Hyde"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Science fiction",
+        "Horror tales",
+        "London (England) -- Fiction",
+        "Physicians -- Fiction",
+        "Psychological fiction",
+        "Self-experimentation in medicine -- Fiction",
+        "Multiple personality -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/42/pg42.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/42/pg42.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "43",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/43/pg43.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-27"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The strange case of Dr. Jekyll and Mr. Hyde"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Science fiction",
+        "Horror tales",
+        "London (England) -- Fiction",
+        "Physicians -- Fiction",
+        "Psychological fiction",
+        "Self-experimentation in medicine -- Fiction",
+        "Multiple personality -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/43/pg43.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/43/pg43.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "73",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/73/pg73.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1993-07-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Red Badge of Courage: An Episode of the American Civil War"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Historical fiction",
+        "War stories",
+        "United States -- History -- Civil War, 1861-1865 -- Fiction",
+        "Virginia -- History -- Civil War, 1861-1865 -- Fiction",
+        "Chancellorsville, Battle of, Chancellorsville, Va., 1863 -- Fiction",
+        "PS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/73/pg73.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/73/pg73.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "84",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/84/pg84.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1993-10-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Frankenstein; or, The modern Prometheus"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Frankenstein",
+        "There are improved editions of this title, eBook #41445 (1818 ed.) and #42324 (1831 ed.)."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Science fiction",
+        "Horror tales",
+        "Gothic fiction",
+        "Scientists -- Fiction",
+        "Monsters -- Fiction",
+        "Frankenstein, Victor (Fictitious character) -- Fiction",
+        "Frankenstein's monster (Fictitious character) -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/84/pg84.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "97",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/97/pg97.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-01-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Flatland: A Romance of Many Dimensions"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Flatland"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fourth dimension",
+        "QA"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/97/pg97.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/97/pg97.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "98",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/98/pg98.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-01-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "A Tale of Two Cities"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Historical fiction",
+        "France -- History -- Revolution, 1789-1799 -- Fiction",
+        "London (England) -- History -- 18th century -- Fiction",
+        "War stories",
+        "Executions and executioners -- Fiction",
+        "French -- England -- London -- Fiction",
+        "Lookalikes -- Fiction",
+        "British -- France -- Paris -- Fiction",
+        "Paris (France) -- History -- 1789-1799 -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/98/pg98.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/98/pg98.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "107",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/107/pg107.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Far from the Madding Crowd"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Far_from_the_Madding_Crowd"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Didactic fiction",
+        "Love stories",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "Pastoral fiction",
+        "Farm life -- Fiction",
+        "Women farmers -- Fiction",
+        "Wessex (England) -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/107/pg107.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/107/pg107.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "108",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/108/pg108.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-03-08"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Return of Sherlock Holmes"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Return_of_Sherlock_Holmes"
+      ],
+      "tableOfContents": [
+        "The adventure of the empty house -- The adventure of the Norwood builder -- The adventure of the dancing men -- The adventure of the solitary cyclist -- The adventure of the priory school -- The adventure of Black Peter -- The adventure of Charles Augustus Milverton -- The adventure of the six Napoleons -- The adventure of the three students -- The adventure of the golden pince-nez -- The adventure of the missing three-quarter -- The adventure of the Abbey Grange -- The adventure of the second stain."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories, English",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/108/pg108.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/108/pg108.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "117",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/117/pg117.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-03-01"
+      ],
+      "rights": [
+        "Copyrighted. Read the copyright notice inside this book for details."
+      ],
+      "title": [
+        "Symphony No. 5 in C minor Opus 67"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)",
+        "Music file"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Music",
+        "M"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/117/pg117.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/117/pg117.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "120",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/120/pg120.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-02-26"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Treasure Island"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Treasure_Island"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Sea stories",
+        "Pirates -- Fiction",
+        "Treasure troves -- Fiction",
+        "Treasure Island (Imaginary place) -- Fiction",
+        "PR",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/120/pg120.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/120/pg120.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "123",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/123/pg123.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-04-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "At the Earth's Core"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/At_the_Earth%27s_Core_(novel)",
+        "Pellucidar"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Science fiction",
+        "Fantasy fiction",
+        "Adventure stories",
+        "Earth (Planet) -- Core -- Fiction",
+        "PS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/123/pg123.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/123/pg123.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "143",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/143/pg143.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-03-11"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Mayor of Casterbridge"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Mayor_of_Casterbridge"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Psychological fiction",
+        "Fathers and daughters -- Fiction",
+        "Men -- England -- Fiction",
+        "Wessex (England) -- Fiction",
+        "Runaway husbands -- Fiction",
+        "Atonement -- Fiction",
+        "Mayors -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/143/pg143.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/143/pg143.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "144",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/144/pg144.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-01-12"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Voyage Out"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Voyage_Out"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Young women -- Fiction",
+        "Love stories",
+        "Bildungsromans",
+        "Ocean travel -- Fiction",
+        "Women travelers -- Fiction",
+        "British -- South America -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/144/pg144.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/144/pg144.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "145",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/145/pg145.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-07-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Middlemarch"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Middlemarch"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Didactic fiction",
+        "City and town life -- Fiction",
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Domestic fiction",
+        "Married people -- Fiction",
+        "Bildungsromans",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/145/pg145.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/145/pg145.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "156",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/156/pg156.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-08-01"
+      ],
+      "rights": [
+        "Copyrighted. Read the copyright notice inside this book for details."
+      ],
+      "title": [
+        "Symphony No. 5 in C minor, Opus 67"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Symphony_No._5_(Beethoven)",
+        "Music file"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Music",
+        "M"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/156/pg156.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/156/pg156.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "174",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/174/pg174.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1994-10-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Picture of Dorian Gray"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Didactic fiction",
+        "Supernatural -- Fiction",
+        "Conduct of life -- Fiction",
+        "Portraits -- Fiction",
+        "Great Britain -- History -- Victoria, 1837-1901 -- Fiction",
+        "London (England) -- History -- 1800-1950 -- Fiction",
+        "Appearance (Philosophy) -- Fiction",
+        "Paranormal fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/174/pg174.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/174/pg174.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "201",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/201/pg201.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-01-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Flatland: A Romance of Many Dimensions"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Flatland"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fourth dimension",
+        "QA"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/201/pg201.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/201/pg201.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "219",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/219/pg219.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-01-09"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Heart of Darkness"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Heart_of_Darkness",
+        "See also PG#526"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Africa -- Fiction",
+        "Europeans -- Africa -- Fiction",
+        "Trading posts -- Fiction",
+        "Degeneration -- Fiction",
+        "Imperialism -- Fiction",
+        "Psychological fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/219/pg219.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/219/pg219.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "221",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/221/pg221.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Return of Sherlock Holmes"
+      ],
+      "description": [
+        "Magazine Edition",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Return_of_Sherlock_Holmes",
+        "There is an improved edition of this title, eBook #108"
+      ],
+      "tableOfContents": [
+        "The Adventure of the empty house\r\nThe adventure of the Norwood builder\r\nThe adventure of the dancing men\r\nThe adventure of the solitary cyclist\r\nThe adventure of the priory school\r\nThe adventure of Black Peter\r\nThe adventure of Charles Augustus Milverton\r\nThe adventure of the six Napoleons\r\nThe adventure of the three students\r\nThe adventure of the golden pince-nez\r\nThe adventure of the missing three-quarter\r\nThe adventure of the Abbey Grange\r\nThe adventure of the second stain"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories, English",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/221/pg221.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/221/pg221.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "229",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/229/pg229.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Bucolics and Eclogues"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Eclogues"
+      ],
+      "language": [
+        "la"
+      ],
+      "subject": [
+        "Country life -- Rome -- Poetry",
+        "Pastoral poetry, Latin",
+        "PA"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/229/pg229.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/229/pg229.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "230",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/230/pg230.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Bucolics and Eclogues"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Eclogues"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Pastoral poetry, Latin -- Translations into English",
+        "Country life -- Rome -- Poetry",
+        "PA"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/230/pg230.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/230/pg230.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "236",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/236/pg236.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-01-16"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Jungle Book"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Jungle_Book"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Short stories",
+        "Animals -- Fiction",
+        "Jungles -- Fiction",
+        "India -- Fiction",
+        "Jungle animals -- Fiction",
+        "Mowgli (Fictitious character) -- Fiction",
+        "Adventure stories, English",
+        "Feral children -- Fiction",
+        "India -- History -- 19th century -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/236/pg236.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/236/pg236.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "289",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/289/pg289.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-07-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Wind in the Willows"
+      ],
+      "description": [
+        "There is an improved edition of this title, eBook #27805",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Wind_in_the_Willows"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fantasy fiction",
+        "Animals -- Fiction",
+        "Humorous stories",
+        "England -- Fiction",
+        "Friendship -- Fiction",
+        "Pastoral fiction",
+        "Country life -- Fiction",
+        "River life -- Fiction",
+        "PR",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/289/pg289.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/289/pg289.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "345",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/345/pg345.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1995-10-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Dracula"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Dracula"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Horror tales",
+        "Epistolary fiction",
+        "Gothic fiction",
+        "Vampires -- Fiction",
+        "Dracula, Count (Fictitious character) -- Fiction",
+        "Transylvania (Romania) -- Fiction",
+        "Whitby (England) -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/345/pg345.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/345/pg345.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "420",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/420/pg420.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Dorothy and the Wizard in Oz"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Dorothy_and_the_Wizard_in_Oz"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Oz (Imaginary place) -- Juvenile fiction",
+        "Fantasy literature",
+        "Friendship -- Juvenile fiction",
+        "Dragons -- Juvenile fiction",
+        "Cousins -- Juvenile fiction",
+        "Mountains -- Juvenile fiction",
+        "Magic -- Juvenile fiction",
+        "Cats -- Juvenile fiction",
+        "Ranches -- Juvenile fiction",
+        "Earthquakes -- Juvenile fiction",
+        "Kittens -- Juvenile fiction",
+        "Nephews -- Juvenile fiction",
+        "Trials -- Juvenile fiction",
+        "Gale, Dorothy (Fictitious character) -- Juvenile fiction",
+        "Wizard of Oz (Fictitious character) -- Juvenile fiction",
+        "Piglets -- Juvenile fiction",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/420/pg420.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/420/pg420.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "463",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/463/pg463.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Red Badge of Courage: An Episode of the American Civil War"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Red_Badge_of_Courage"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Historical fiction",
+        "War stories",
+        "United States -- History -- Civil War, 1861-1865 -- Fiction",
+        "Virginia -- History -- Civil War, 1861-1865 -- Fiction",
+        "Chancellorsville, Battle of, Chancellorsville, Va., 1863 -- Fiction",
+        "PS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/463/pg463.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/463/pg463.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "468",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/468/pg468.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Manon Lescaut"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Manon_Lescaut"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Adventure stories",
+        "Man-woman relationships -- Fiction",
+        "Lescaut, Manon, 1689-1721 -- Fiction",
+        "PQ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/468/pg468.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/468/pg468.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "521",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/521/pg521.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-05-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Life and Adventures of Robinson Crusoe"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Robinson_Crusoe"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Shipwreck survival -- Fiction",
+        "Islands -- Fiction",
+        "Crusoe, Robinson (Fictitious character) -- Fiction",
+        "Atlantic Ocean -- Fiction",
+        "Adventure stories",
+        "Castaways -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/521/pg521.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/521/pg521.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "526",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/526/pg526.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2006-01-09"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Heart of Darkness"
+      ],
+      "description": [
+        "There is an improved edition of this title, eBook #219",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Heart_of_Darkness",
+        "See also PG#219"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Africa -- Fiction",
+        "Europeans -- Africa -- Fiction",
+        "Trading posts -- Fiction",
+        "Degeneration -- Fiction",
+        "Imperialism -- Fiction",
+        "Psychological fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/526/pg526.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/526/pg526.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "545",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/545/pg545.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-06-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "At the Earth's Core"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/At_the_Earth%27s_Core_(novel)"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Science fiction",
+        "Fantasy fiction",
+        "Adventure stories",
+        "Earth (Planet) -- Core -- Fiction",
+        "PS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/545/pg545.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/545/pg545.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "600",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/600/pg600.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-07-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Notes from the Underground"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Notes_from_Underground"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Political fiction",
+        "Russia -- History -- 1801-1917 -- Fiction",
+        "Russia -- Officials and employees -- Fiction",
+        "PG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/600/pg600.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/600/pg600.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "619",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/619/pg619.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-08-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Warden"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Warden"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Satire",
+        "Domestic fiction",
+        "Clergy -- Fiction",
+        "Barsetshire (England : Imaginary place) -- Fiction",
+        "Almshouses -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/619/pg619.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/619/pg619.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "730",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/730/pg730.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-11-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Oliver Twist"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Oliver_Twist",
+        "There is an improved edition of this title, eBook #46675"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Orphans -- Fiction",
+        "London (England) -- Fiction",
+        "Bildungsromans",
+        "Boys -- Fiction",
+        "Criminals -- Fiction",
+        "Kidnapping victims -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/730/pg730.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/730/pg730.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "731",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/731/pg731.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 1"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/731/pg731.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/731/pg731.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "732",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/732/pg732.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 2"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/732/pg732.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/732/pg732.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "733",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/733/pg733.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 3"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/733/pg733.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/733/pg733.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "734",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/734/pg734.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 4"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/734/pg734.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/734/pg734.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "735",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/735/pg735.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 5"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/735/pg735.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/735/pg735.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "736",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/736/pg736.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-11-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 6"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/736/pg736.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/736/pg736.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "768",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/768/pg768.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1996-12-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Wuthering Heights"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Wuthering_Heights"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Revenge -- Fiction",
+        "Psychological fiction",
+        "Rejection (Psychology) -- Fiction",
+        "Love stories",
+        "Domestic fiction",
+        "Yorkshire (England) -- Fiction",
+        "Foundlings -- Fiction",
+        "Rural families -- Fiction",
+        "Heathcliff (Fictitious character : Brontë) -- Fiction",
+        "Triangles (Interpersonal relations) -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/768/pg768.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/768/pg768.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "785",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/785/pg785.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-01-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "alternative": [
+        "De rerum natura. English"
+      ],
+      "title": [
+        "On the Nature of Things"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/De_rerum_natura"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Didactic poetry, Latin -- Translations into English",
+        "Philosophy, Ancient -- Poetry",
+        "PA"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/785/pg785.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/785/pg785.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "786",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/786/pg786.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-01-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Hard Times"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Hard_Times_(novel)"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "England -- Fiction",
+        "Domestic fiction",
+        "Social problems -- Fiction",
+        "Utilitarianism -- Fiction",
+        "Education -- Fiction",
+        "Political fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/786/pg786.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/786/pg786.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "826",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/826/pg826.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Latin Vulgate, Esther: Liber Esther"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Book_of_Esther"
+      ],
+      "language": [
+        "la"
+      ],
+      "subject": [
+        "Bible. Esther",
+        "BS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/826/pg826.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/826/pg826.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "827",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/827/pg827.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-02-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Latin Vulgate, Esther: Liber Esther"
+      ],
+      "description": [
+        "Septuagint arrangement",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Book_of_Esther"
+      ],
+      "language": [
+        "la"
+      ],
+      "subject": [
+        "Bible. Esther",
+        "BS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/827/pg827.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/827/pg827.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "834",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/834/pg834.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-03-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Memoirs of Sherlock Holmes"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Memoirs_of_Sherlock_Holmes"
+      ],
+      "tableOfContents": [
+        "Silver Blaze -- The yellow face -- The stock-broker's clerk -- The \"Gloria Scott\" -- The Musgrave ritual -- The Reigate puzzle -- The crooked man -- The resident patient -- The Greek interpreter -- The naval treaty -- The final problem."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Holmes, Sherlock (Fictitious character) -- Fiction",
+        "Private investigators -- England -- Fiction",
+        "Detective and mystery stories, English",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/834/pg834.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/834/pg834.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "873",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/873/pg873.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-04-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "A House of Pomegranates"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/A_House_of_Pomegranates"
+      ],
+      "tableOfContents": [
+        "The young king -- The birthday of the Infanta -- The fisherman and his soul -- The Star-child."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Fairy tales",
+        "Children's stories, English",
+        "Short stories, English",
+        "PR",
+        "PZ"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/873/pg873.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/873/pg873.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "890",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/890/pg890.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 1"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/890/pg890.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/890/pg890.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "891",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/891/pg891.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 2"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/891/pg891.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/891/pg891.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "892",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/892/pg892.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 3"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/892/pg892.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/892/pg892.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "893",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/893/pg893.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 4"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/893/pg893.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/893/pg893.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "894",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/894/pg894.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 5"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/894/pg894.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/894/pg894.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "895",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/895/pg895.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2008-06-07"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "History of the Decline and Fall of the Roman Empire — Volume 6"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_History_of_the_Decline_and_Fall_of_the_Roman_Empire",
+        "HTML"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+        "Byzantine Empire -- History -- To 527",
+        "DG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/895/pg895.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/895/pg895.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "910",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/910/pg910.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-05-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "White Fang"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/White_Fang"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Wolfdogs -- Fiction",
+        "Adventure stories",
+        "Canada, Northern -- Fiction",
+        "PS"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/910/pg910.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/910/pg910.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "944",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/944/pg944.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-06-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Voyage of the Beagle"
+      ],
+      "description": [
+        "See also PG#3704 illustrated edition",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Voyage_of_the_Beagle"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Natural history",
+        "Beagle Expedition (1831-1836)",
+        "Geology",
+        "Voyages around the world -- History -- 19th century",
+        "South America -- Discovery and exploration",
+        "QH"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/944/pg944.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/944/pg944.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "1023",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/1023/pg1023.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-08-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Bleak House"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Bleak_House"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "London (England) -- Fiction",
+        "Inheritance and succession -- Fiction",
+        "Young women -- Fiction",
+        "Domestic fiction",
+        "Bildungsromans",
+        "Guardian and ward -- Fiction",
+        "Illegitimate children -- Fiction",
+        "Legal stories",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/1023/pg1023.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/1023/pg1023.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "1114",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/1114/pg1114.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1997-11-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "The Merchant of Venice"
+      ],
+      "description": [
+        "The First Folio, 1623",
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/The_Merchant_of_Venice"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Comedy plays",
+        "Jews -- Italy -- Drama",
+        "Moneylenders -- Drama",
+        "Venice (Italy) -- Drama",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/files/1114/cover.jpg",
+      "https://www.gutenberg.org/cache/epub/1114/pg1114.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/1114/pg1114.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "1342",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/1342/pg1342.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "1998-06-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "Pride and Prejudice"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+        "This title is also available as eBook #42671."
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "England -- Fiction",
+        "Young women -- Fiction",
+        "Love stories",
+        "Sisters -- Fiction",
+        "Domestic fiction",
+        "Courtship -- Fiction",
+        "Social classes -- Fiction",
+        "PR"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/1342/pg1342.cover.small.jpg"
+    ]
+  },
+  {
+    "source": "gutenberg",
+    "external_id": "2600",
+    "evidence_url": "https://www.gutenberg.org/cache/epub/2600/pg2600.rdf",
+    "metadata": {
+      "publisher": [
+        "Project Gutenberg"
+      ],
+      "issued": [
+        "2001-04-01"
+      ],
+      "rights": [
+        "Public domain in the USA."
+      ],
+      "title": [
+        "War and Peace"
+      ],
+      "description": [
+        "Wikipedia page about this book: https://en.wikipedia.org/wiki/War_and_Peace"
+      ],
+      "language": [
+        "en"
+      ],
+      "subject": [
+        "Historical fiction",
+        "War stories",
+        "Napoleonic Wars, 1800-1815 -- Campaigns -- Russia -- Fiction",
+        "Russia -- History -- Alexander I, 1801-1825 -- Fiction",
+        "Aristocracy (Social class) -- Russia -- Fiction",
+        "PG"
+      ]
+    },
+    "covers": [
+      "https://www.gutenberg.org/cache/epub/2600/pg2600.cover.medium.jpg",
+      "https://www.gutenberg.org/cache/epub/2600/pg2600.cover.small.jpg"
+    ]
+  }
+]

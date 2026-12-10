@@ -1,0 +1,507 @@
+{
+  "audited_at_utc": "2026-12-09T17:27:49.700382+00:00",
+  "rows": {
+    "books": 3311,
+    "authors": 2732,
+    "book_authors": 3641,
+    "source_records": 3323,
+    "sources": 3
+  },
+  "source_quality": {
+    "google_books": {
+      "records": 1113,
+      "placeholder_titles": 0,
+      "title": 1113,
+      "url": 1113,
+      "authors": 1101,
+      "description": 965,
+      "publisher": 876,
+      "published_year": 1111,
+      "isbns": 672,
+      "categories": 1032,
+      "language": 1113,
+      "image_url": 1056,
+      "price": 65,
+      "catalog_records": 1113,
+      "isbns_from_additional_metadata": 9,
+      "description_from_additional_metadata": 7,
+      "publisher_from_additional_metadata": 12,
+      "categories_from_additional_metadata": 5,
+      "distinct_linked_books": 1113,
+      "distinct_catalog_editions": 1113,
+      "distinct_cleaned_groups": 1113
+    },
+    "internet_archive": {
+      "records": 1110,
+      "placeholder_titles": 10,
+      "title": 1110,
+      "url": 1110,
+      "authors": 995,
+      "description": 193,
+      "publisher": 580,
+      "published_year": 1107,
+      "isbns": 330,
+      "categories": 171,
+      "language": 956,
+      "image_url": 35,
+      "price": 0,
+      "catalog_records": 1100,
+      "image_url_from_additional_metadata": 35,
+      "distinct_linked_books": 1110,
+      "distinct_catalog_editions": 1100,
+      "distinct_cleaned_groups": 1110
+    },
+    "gutenberg": {
+      "records": 1100,
+      "placeholder_titles": 0,
+      "title": 1100,
+      "url": 1100,
+      "authors": 1093,
+      "description": 0,
+      "publisher": 0,
+      "published_year": 0,
+      "isbns": 1,
+      "categories": 1099,
+      "language": 1100,
+      "image_url": 61,
+      "price": 0,
+      "catalog_records": 1098,
+      "image_url_from_additional_metadata": 61,
+      "isbns_from_additional_metadata": 1,
+      "distinct_linked_books": 1100,
+      "distinct_catalog_editions": 1098,
+      "distinct_cleaned_groups": 1100
+    }
+  },
+  "https_or_http_links": 3323,
+  "prices": 65,
+  "known_collection_timestamps": 323,
+  "database_raw_missing_or_different_from_jsonl": 0,
+  "database_books_without_source": 0,
+  "processed_groups": 3311,
+  "catalog_editions": 3299,
+  "catalog_editions_with_image": 1144,
+  "catalog_data_issues": {
+    "not_a_book": 2,
+    "unknown_title": 10
+  },
+  "editions_in_multiple_sources": 12,
+  "edition_source_combinations": {
+    "google_books+internet_archive": 12
+  },
+  "multisource_editions": {
+    "1019": [
+      {
+        "source": "google_books",
+        "external_id": "jgIitAEACAAJ",
+        "title": "Spiritual and Social Commentary",
+        "url": "http://books.google.co.uk/books?id=jgIitAEACAAJ&dq=isbn:9781640825680&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2017,
+        "isbn13": [
+          "9781640825680"
+        ],
+        "publisher": "",
+        "language": "en",
+        "authors": [
+          "Billy Spears"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "spiritualsocialc0000bill",
+        "title": "Spiritual and Social Commentary",
+        "url": "https://archive.org/details/spiritualsocialc0000bill",
+        "published_year": 2017,
+        "isbn13": [
+          "9781640825680"
+        ],
+        "publisher": "Page Publishing, Inc.",
+        "language": "eng",
+        "authors": [
+          "Billy Spears"
+        ]
+      }
+    ],
+    "1020": [
+      {
+        "source": "google_books",
+        "external_id": "B3ROOAAACAAJ",
+        "title": "The Dream and the Grace",
+        "url": "http://books.google.co.uk/books?id=B3ROOAAACAAJ&dq=isbn:9780715207772&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2001,
+        "isbn13": [
+          "9780715207772"
+        ],
+        "publisher": "St Andrew Press",
+        "language": "en",
+        "authors": [
+          "James A. Whyte"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "dreamgrace0000jame",
+        "title": "The Dream and the Grace",
+        "url": "https://archive.org/details/dreamgrace0000jame",
+        "published_year": 2001,
+        "isbn13": [
+          "9780715207772"
+        ],
+        "publisher": "Saint Andrew Press, Hymns Ancient & Modern Ltd",
+        "language": "eng",
+        "authors": [
+          "James A. Whyte"
+        ]
+      }
+    ],
+    "1029": [
+      {
+        "source": "google_books",
+        "external_id": "Xrp_MgEACAAJ",
+        "title": "Drug Interaction Facts, 1992",
+        "url": "http://books.google.co.uk/books?id=Xrp_MgEACAAJ&dq=isbn:9780932686398&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 1992,
+        "isbn13": [
+          "9780932686398"
+        ],
+        "publisher": "Facts and Comparisons",
+        "language": "en",
+        "authors": [
+          "David S. Tatro",
+          "Bernie R. Olin"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "druginteractionf0000davi_f5s1",
+        "title": "Drug Interaction Facts 1992",
+        "url": "https://archive.org/details/druginteractionf0000davi_f5s1",
+        "published_year": 1992,
+        "isbn13": [
+          "9780932686398"
+        ],
+        "publisher": "Facts and Comparisons",
+        "language": "eng",
+        "authors": [
+          "David S. Tatro"
+        ]
+      }
+    ],
+    "1036": [
+      {
+        "source": "google_books",
+        "external_id": "RQ2OAQAACAAJ",
+        "title": "The Dreamy Jeany Series",
+        "url": "http://books.google.co.uk/books?id=RQ2OAQAACAAJ&dq=isbn:9780995722804&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2017,
+        "isbn13": [
+          "9780995722804"
+        ],
+        "publisher": "",
+        "language": "en",
+        "authors": [
+          "Clayre Bennett"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "dreamyjeanyserie0000clay",
+        "title": "The Dreamy Jeany Series: The Light",
+        "url": "https://archive.org/details/dreamyjeanyserie0000clay",
+        "published_year": 2017,
+        "isbn13": [
+          "9780995722804"
+        ],
+        "publisher": "Clayre",
+        "language": "eng",
+        "authors": [
+          "Clayre Bennett"
+        ]
+      }
+    ],
+    "1076": [
+      {
+        "source": "google_books",
+        "external_id": "jGH8PAAACAAJ",
+        "title": "La Laguna",
+        "url": "http://books.google.co.uk/books?id=jGH8PAAACAAJ&dq=isbn:9781572744479&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2001,
+        "isbn13": [
+          "9781572744479"
+        ],
+        "publisher": "Books for Young Learners",
+        "language": "es",
+        "authors": [
+          "Janice Boland"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "lalagunabooksfor0000jani",
+        "title": "LA Laguna (Books for Young Learners)",
+        "url": "https://archive.org/details/lalagunabooksfor0000jani",
+        "published_year": 2001,
+        "isbn13": [
+          "9781572744479"
+        ],
+        "publisher": "Richard C Owen Pub",
+        "language": "spa",
+        "authors": [
+          "Janice Boland"
+        ]
+      }
+    ],
+    "1185": [
+      {
+        "source": "google_books",
+        "external_id": "BNyipwAACAAJ",
+        "title": "From Faith to Reason",
+        "url": "http://books.google.co.uk/books?id=BNyipwAACAAJ&dq=isbn:9781607461906&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2011,
+        "isbn13": [
+          "9781607461906"
+        ],
+        "publisher": "Fastpencil Incorporated",
+        "language": "en",
+        "authors": [
+          "Brian Baker"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "isbn_9781607461906",
+        "title": "From Faith to Reason: Did God create mankind or did mankind create God?",
+        "url": "https://archive.org/details/isbn_9781607461906",
+        "published_year": 2011,
+        "isbn13": [
+          "9781607461906"
+        ],
+        "publisher": "FastPencil, Inc.",
+        "language": "eng",
+        "authors": [
+          "Brian Baker"
+        ]
+      }
+    ],
+    "1187": [
+      {
+        "source": "google_books",
+        "external_id": "yhOpcQAACAAJ",
+        "title": "Un soupçon d'interdit",
+        "url": "http://books.google.co.uk/books?id=yhOpcQAACAAJ&dq=isbn:9782714446022&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2010,
+        "isbn13": [
+          "9782714446022"
+        ],
+        "publisher": "",
+        "language": "fr",
+        "authors": [
+          "Françoise Bourdin"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "unsoupondinterdi0000bour",
+        "title": "Un soupçon d'interdit",
+        "url": "https://archive.org/details/unsoupondinterdi0000bour",
+        "published_year": 2010,
+        "isbn13": [
+          "9782714446022"
+        ],
+        "publisher": "Paris : Belfond",
+        "language": "fre",
+        "authors": [
+          "Bourdin, Françoise, 1952-"
+        ]
+      }
+    ],
+    "1197": [
+      {
+        "source": "google_books",
+        "external_id": "6tXkDQAAQBAJ",
+        "title": "Yet, Home",
+        "url": "http://books.google.co.uk/books?id=6tXkDQAAQBAJ&dq=isbn:9781365522413&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2016,
+        "isbn13": [
+          "9781365522413"
+        ],
+        "publisher": "Lulu.com",
+        "language": "en",
+        "authors": [
+          "Irene Noor"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "yethome0000noor",
+        "title": "YET, HOME",
+        "url": "https://archive.org/details/yethome0000noor",
+        "published_year": 2016,
+        "isbn13": [
+          "9781365522413"
+        ],
+        "publisher": "[Place of publication not identified], LULU COM",
+        "language": "eng",
+        "authors": [
+          "NOOR, IRENE"
+        ]
+      }
+    ],
+    "1215": [
+      {
+        "source": "google_books",
+        "external_id": "lYAMogEACAAJ",
+        "title": "Fearless Conversation Participant Guide: Is God in Control of My Life?",
+        "url": "http://books.google.co.uk/books?id=lYAMogEACAAJ&dq=isbn:9781470716844&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2015,
+        "isbn13": [
+          "9781470716844"
+        ],
+        "publisher": "Group Publishing (Company)",
+        "language": "en",
+        "authors": [
+          "Group Publishing"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "isbn_9781470716844",
+        "title": "Fearless Conversation Participant Guide: Is God in Control of My Life?",
+        "url": "https://archive.org/details/isbn_9781470716844",
+        "published_year": 2015,
+        "isbn13": [
+          "9781470716844"
+        ],
+        "publisher": "Group Publishing, Incorporated",
+        "language": "eng",
+        "authors": [
+          "Group Publishing"
+        ]
+      }
+    ],
+    "1231": [
+      {
+        "source": "google_books",
+        "external_id": "WJTNzAEACAAJ",
+        "title": "Just the Right Home",
+        "url": "http://books.google.co.uk/books?id=WJTNzAEACAAJ&dq=isbn:9780764132995&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2006,
+        "isbn13": [
+          "9780764132995"
+        ],
+        "publisher": "B.E.S. Publishing",
+        "language": "en",
+        "authors": [
+          "Judy Kentor Schmauss"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "justrighthome0000schm_m2j8",
+        "title": "Just the right home",
+        "url": "https://archive.org/details/justrighthome0000schm_m2j8",
+        "published_year": 2006,
+        "isbn13": [
+          "9780764132995"
+        ],
+        "publisher": "Hauppauge, N.Y. : Barron's",
+        "language": "eng",
+        "authors": [
+          "Schmauss, Judy Kentor"
+        ]
+      }
+    ],
+    "1250": [
+      {
+        "source": "google_books",
+        "external_id": "Dm9tAAAACAAJ",
+        "title": "Kerst met Cas",
+        "url": "http://books.google.co.uk/books?id=Dm9tAAAACAAJ&dq=isbn:9789051217254&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 1997,
+        "isbn13": [
+          "9789051217254"
+        ],
+        "publisher": "",
+        "language": "nl",
+        "authors": [
+          "Cas Spijkers",
+          "Hennie Franssen-Seebregts"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "kerstmetcasbijzo0000spij",
+        "title": "Kerst met Cas : bijzondere kerstmenu's met tips voor tafeldekken en kerstversieringen",
+        "url": "https://archive.org/details/kerstmetcasbijzo0000spij",
+        "published_year": 1997,
+        "isbn13": [
+          "9789051217254"
+        ],
+        "publisher": "Baarn : Tirion",
+        "language": "dut",
+        "authors": [
+          "Spijkers, Cas, 1946-2011"
+        ]
+      }
+    ],
+    "1260": [
+      {
+        "source": "google_books",
+        "external_id": "IN_BAAAACAAJ",
+        "title": "A Nurse's Search and Rescue",
+        "url": "http://books.google.co.uk/books?id=IN_BAAAACAAJ&dq=isbn:9780263188608&hl=&as_pt=BOOKS&source=gbs_api",
+        "published_year": 2006,
+        "isbn13": [
+          "9780263188608"
+        ],
+        "publisher": "",
+        "language": "en",
+        "authors": [
+          "Alison Roberts"
+        ]
+      },
+      {
+        "source": "internet_archive",
+        "external_id": "nursessearchresc0000robe",
+        "title": "A nurse's search and rescue",
+        "url": "https://archive.org/details/nursessearchresc0000robe",
+        "published_year": 2006,
+        "isbn13": [
+          "9780263188608"
+        ],
+        "publisher": "Richmond : Mills & Boon",
+        "language": "eng",
+        "authors": [
+          "Roberts, Alison, 1956-"
+        ]
+      }
+    ]
+  },
+  "database_books_spanning_multiple_processed_groups": 0,
+  "processed_groups_spanning_multiple_database_books": 0,
+  "indexes_excluding_primary_keys": {
+    "books": [
+      "books_dedup_key_key",
+      "ix_books_normalized_title"
+    ],
+    "authors": [
+      "authors_normalized_name_key"
+    ],
+    "book_authors": [
+      "ix_book_authors_author_id"
+    ],
+    "source_records": [
+      "ix_source_records_book_id",
+      "uq_source_external_id"
+    ],
+    "sources": [
+      "sources_code_key"
+    ]
+  },
+  "validated_constraints": {
+    "c": 3,
+    "f": 4,
+    "p": 5,
+    "u": 4
+  }
+}

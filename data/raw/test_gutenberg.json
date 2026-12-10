@@ -1,0 +1,102 @@
+[
+  {
+    "external_id": "1",
+    "title": "The Declaration of Independence of the United States of America",
+    "authors": "Jefferson, Thomas, 1743-1826",
+    "issued": "1971-12-01",
+    "language": "en",
+    "subjects": "United States -- History -- Revolution, 1775-1783 -- Sources; United States. Declaration of Independence",
+    "source_url": "https://www.gutenberg.org/ebooks/1",
+    "price": null
+  },
+  {
+    "external_id": "2",
+    "title": "The United States Bill of Rights\r\nThe Ten Original Amendments to the Constitution of the United States",
+    "authors": "United States",
+    "issued": "1972-12-01",
+    "language": "en",
+    "subjects": "Civil rights -- United States -- Sources; United States. Constitution. 1st-10th Amendments",
+    "source_url": "https://www.gutenberg.org/ebooks/2",
+    "price": null
+  },
+  {
+    "external_id": "3",
+    "title": "John F. Kennedy's Inaugural Address",
+    "authors": "Kennedy, John F. (John Fitzgerald), 1917-1963",
+    "issued": "1973-11-01",
+    "language": "en",
+    "subjects": "United States -- Foreign relations -- 1961-1963; Presidents -- United States -- Inaugural addresses",
+    "source_url": "https://www.gutenberg.org/ebooks/3",
+    "price": null
+  },
+  {
+    "external_id": "4",
+    "title": "Lincoln's Gettysburg Address\r\nGiven November 19, 1863 on the battlefield near Gettysburg, Pennsylvania, USA",
+    "authors": "Lincoln, Abraham, 1809-1865",
+    "issued": "1973-11-01",
+    "language": "en",
+    "subjects": "Consecration of cemeteries -- Pennsylvania -- Gettysburg; Soldiers' National Cemetery (Gettysburg, Pa.); Lincoln, Abraham, 1809-1865. Gettysburg address",
+    "source_url": "https://www.gutenberg.org/ebooks/4",
+    "price": null
+  },
+  {
+    "external_id": "5",
+    "title": "The United States Constitution",
+    "authors": "United States",
+    "issued": "1975-12-01",
+    "language": "en",
+    "subjects": "United States -- Politics and government -- 1783-1789 -- Sources; United States. Constitution",
+    "source_url": "https://www.gutenberg.org/ebooks/5",
+    "price": null
+  },
+  {
+    "external_id": "6",
+    "title": "Give Me Liberty or Give Me Death",
+    "authors": "Henry, Patrick, 1736-1799",
+    "issued": "1976-12-01",
+    "language": "en",
+    "subjects": "Speeches, addresses, etc., American; United States -- Politics and government -- 1775-1783 -- Sources; Virginia -- Politics and government -- 1775-1783 -- Sources",
+    "source_url": "https://www.gutenberg.org/ebooks/6",
+    "price": null
+  },
+  {
+    "external_id": "7",
+    "title": "The Mayflower Compact",
+    "authors": "",
+    "issued": "1977-12-01",
+    "language": "en",
+    "subjects": "Massachusetts -- History -- New Plymouth, 1620-1691 -- Sources; Pilgrims (New Plymouth Colony); Mayflower Compact (1620)",
+    "source_url": "https://www.gutenberg.org/ebooks/7",
+    "price": null
+  },
+  {
+    "external_id": "8",
+    "title": "Abraham Lincoln's Second Inaugural Address",
+    "authors": "Lincoln, Abraham, 1809-1865",
+    "issued": "1978-12-01",
+    "language": "en",
+    "subjects": "United States -- Politics and government -- 1861-1865; Presidents -- United States -- Inaugural addresses",
+    "source_url": "https://www.gutenberg.org/ebooks/8",
+    "price": null
+  },
+  {
+    "external_id": "9",
+    "title": "Abraham Lincoln's First Inaugural Address",
+    "authors": "Lincoln, Abraham, 1809-1865",
+    "issued": "1979-12-01",
+    "language": "en",
+    "subjects": "United States -- Politics and government -- 1861-1865; Presidents -- United States -- Inaugural addresses",
+    "source_url": "https://www.gutenberg.org/ebooks/9",
+    "price": null
+  },
+  {
+    "external_id": "10",
+    "title": "The King James Version of the Bible",
+    "authors": "",
+    "issued": "1989-08-01",
+    "language": "en",
+    "subjects": "Bible",
+    "source_url": "https://www.gutenberg.org/ebooks/10",
+    "price": null
+  }
+]

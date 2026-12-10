@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "components.html" import icon, crumbs %}
+{% block title %}Статистика — Librarium{% endblock %}
+{% block content %}
+<div class="shell page-shell stats-page">
+{{ crumbs([('Статистика',none)]) }}
+<section class="page-heading"><h1>Статистика каталога</h1><p>Охват источников, полнота метаданных и результаты интеграции.</p></section>
+<div class="metric-grid">
+{% for key, label in [('source_records','Исходных карточек'),('editions','Уникальных изданий'),('catalog_editions','Изданий в витрине'),('authors','Авторов'),('source_count','Источника'),('multi_source_editions','Межкаталожных совпадений')] %}
+<article class="metric{% if loop.last %} metric-highlight{% endif %}"><strong data-metric="{{ key }}">{{ stats[key]|number }}</strong><span>{{ label }}</span></article>
+{% endfor %}</div>
+{% set fields = [('description','Описания'),('image_url','Изображения'),('isbns','ISBN'),('published_year','Годы издания'),('price','Цены')] %}
+<div class="chart-grid">
+<section class="panel source-chart"><h2>Карточки по источникам</h2><p class="muted">Учитываются все собранные карточки, включая исключённые из витрины.</p>
+{% set top = (stats.sources|map(attribute='records')|max) if stats.sources else 0 %}
+<div class="columns" role="list" aria-label="Сравнение количества карточек">
+{% for source in stats.sources %}<div class="chart-column" role="listitem"><strong>{{ source.records|number }}</strong><div class="column-frame"><span class="column-fill source-{{ source.code }}" style="--level:{{ percent(source.records, top) }}%"></span></div><span>{{ source.name }}</span></div>{% endfor %}
+</div></section>
+<section class="panel"><h2>Полнота данных</h2><p class="muted">Доля изданий с заполненным полем в пользовательской витрине.</p>
+<div class="bar-list">{% for key, label in fields %}{% set quantity = stats.completeness[key] %}{% set width = percent(quantity,stats.catalog_editions) %}
+<div class="bar-item"><div><span>{{ label }}</span><strong>{{ quantity|number }} <small>· {{ width }}%</small></strong></div><div class="bar-track" aria-hidden="true"><div class="bar-value" style="--level:{{ width }}%"></div></div></div>
+{% endfor %}</div></section>
+</div>
+<section class="panel integration-panel"><div><h2>Результаты интеграции</h2><p class="muted">Межкаталожное совпадение подтверждено, когда у одного издания есть карточки из разных источников.</p></div>
+<dl><div><dt>В одном источнике</dt><dd>{{ (stats.catalog_editions-stats.multi_source_editions)|number }}</dd></div><div><dt>В нескольких источниках</dt><dd>{{ stats.multi_source_editions|number }}</dd></div></dl></section>
+<section class="panel source-table"><h2>Сравнение источников</h2><p class="muted">Полнота по связанным изданиям витрины. Цена учитывается по карточкам конкретного источника.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Сравнение источников">
+<table><thead><tr><th scope="col">Источник</th><th scope="col">Карточки</th><th scope="col">Издания</th>{% for key, label in fields %}<th scope="col">{{ label }}</th>{% endfor %}</tr></thead>
+<tbody>{% for source in stats.sources %}{% set coverage = completeness|selectattr('code','equalto',source.code)|first %}<tr><th scope="row">{{ source.name }}</th><td>{{ source.records|number }}</td><td>{{ source.catalog_editions|number }}</td>
+{% for key, label in fields %}<td>{{ coverage[key]|number if coverage is defined else '0' }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div></section>
+<section class="panel examples-panel"><h2>Примеры межкаталожных совпадений</h2><div class="examples">
+{% for book in examples %}<a href="/books/{{ book.id }}"><span><strong>{{ book.title }}</strong><small>{{ book.source_names|join(' · ') }}{% if book.isbns %} · ISBN {{ book.isbns|first }}{% endif %}</small></span>{{ icon('arrow') }}</a>{% endfor %}
+</div></section>
+</div>
+{% endblock %}
